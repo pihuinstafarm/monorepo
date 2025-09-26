@@ -1,0 +1,29 @@
+{
+  "extends": "@repo/typescript-config/hono.json",
+  "compilerOptions": {
+    "target": "es2022", // Or a later version
+    // "module": "commonjs",
+    // "noEmit": false,
+    // "emitDeclarationOnly": true,
+    // "allowImportingTsExtensions" :false,
+    "strict": true, 
+    "esModuleInterop": true, 
+    "forceConsistentCasingInFileNames": true,
+    "noImplicitAny": true,
+    "noImplicitThis": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "skipLibCheck": true, 
+    "baseUrl": "./src",
+    "outDir": "dist", // Output directory for compiled JavaScript,
+    "paths": {
+    //   "types": ["../../jarvis/types"] ,
+    //   "drizzle": ["../../jarvis-admin-flowbite/drizzle"]
+    // "@repo/db/db": ["../../packages/db/src/data.js"],
+    }
+  },
+  "include": ["src", "server.ts"],
+  "ts-node": {
+    "esm": true
+  }
+}

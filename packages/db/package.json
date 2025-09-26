@@ -1,0 +1,56 @@
+{
+  "name": "@repo/db",
+  "type": "module",
+  "scripts": {
+    "push": "npx drizzle-kit push",
+    "studio": "npx drizzle-kit studio",
+    "dev": "docker compose --file docker-compose-dev-db.yml up",
+    "generate": "npx drizzle-kit generate",
+    "migrate": "npx drizzle-kit migrate",
+    "seed": "tsx src/seedscript.ts",
+    "seed:dev": "NODE_ENV=development tsx src/seedscript.ts",
+    "seed:original": "tsx src/datascript.ts",
+    "photo:insert": "tsx src/photo-newscript.ts",
+    "photo:check": "tsx src/check-photos.ts",
+    "build": "tsc --build"
+  },
+  "exports": {
+    "./drizzle-orm": {
+      "types": "./src/drizzle-orm.ts",
+      "default": "./src/drizzle-orm.ts"
+    },
+    "./schema": {
+      "types": "./src/schema.ts",
+      "default": "./src/schema.ts"
+    },
+    "./types": {
+      "types": "./src/types.ts",
+      "default": "./src/types.ts"
+    },
+    "./fields": {
+      "types": "./src/fields.ts",
+      "default": "./src/fields.ts"
+    },
+    "./db": {
+      "types": "./src/db.ts",
+      "default": "./src/db.ts"
+    },
+    "./seed": {
+      "types": "./src/seed.ts",
+      "default": "./src/seed.ts"
+    }
+  },
+  "devDependencies": {
+    "@repo/typescript-config": "*",
+    "@types/firebase": "^3.2.3",
+    "@types/node": "^24.0.10",
+    "@types/pg": "^8.15.4",
+    "drizzle-kit": "^0.31.1",
+    "typescript": "latest"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "drizzle-orm": "^0.44.5",
+    "pg": "^8.16.0"
+  }
+}

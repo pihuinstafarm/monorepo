@@ -1,0 +1,106 @@
+/* Hero Section Background */
+.hero-bg {
+    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)),
+      url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><defs><linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" style="stop-color:%2387CEEB;stop-opacity:1" /><stop offset="100%" style="stop-color:%23B0E0E6;stop-opacity:1" /></linearGradient></defs><rect width="1200" height="600" fill="url(%23skyGradient)"/><rect x="0" y="400" width="1200" height="200" fill="%2342B883"/><rect x="200" y="300" width="150" height="100" fill="%238B4513"/><polygon points="200,300 275,250 350,300" fill="%23A52A2A"/><rect x="215" y="350" width="20" height="50" fill="%236B4423"/><rect x="250" y="330" width="25" height="25" fill="%23ADD8E6"/><rect x="290" y="330" width="25" height="25" fill="%23ADD8E6"/><circle cx="600" cy="200" r="30" fill="%23FFD700"/><ellipse cx="100" cy="380" rx="40" ry="20" fill="%232E7D32"/><ellipse cx="800" cy="370" rx="50" ry="25" fill="%232E7D32"/><ellipse cx="1000" cy="385" rx="35" ry="18" fill="%232E7D32"/><rect x="450" y="500" width="300" height="100" fill="%23D4AF37" rx="15"/><circle cx="470" cy="520" r="8" fill="%23FFD700"/><circle cx="500" cy="530" r="6" fill="%23FFD700"/><circle cx="520" cy="515" r="7" fill="%23FFD700"/></svg>');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+  
+  /* Property Type Backgrounds */
+  .luxury-bg {
+    background: linear-gradient(135deg, #e0f2fe 0%, #b3e5fc 100%);
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="%23e0f2fe"/><circle cx="100" cy="100" r="80" fill="%2303a9f4" opacity="0.1"/><rect x="60" y="60" width="80" height="80" fill="%230277bd" opacity="0.2"/></svg>');
+    background-size: cover;
+  }
+  
+  .sports-bg {
+    background: linear-gradient(135deg, #263238 0%, #37474f 100%);
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="%23263238"/><polygon points="100,20 180,100 100,180 20,100" fill="%23ff6f00" opacity="0.8"/><rect x="50" y="50" width="100" height="100" rx="10" fill="%23ff8f00" opacity="0.6"/></svg>');
+    background-size: cover;
+  }
+  
+  .bigscreen-bg {
+    background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="%23fff3e0"/><rect x="40" y="60" width="120" height="80" rx="10" fill="%23ff9800" opacity="0.3"/><circle cx="100" cy="100" r="20" fill="%23f57c00" opacity="0.8"/></svg>');
+    background-size: cover;
+  }
+  
+  .kids-bg {
+    background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="%23f3e5f5"/><circle cx="60" cy="60" r="25" fill="%23e91e63" opacity="0.6"/><circle cx="140" cy="60" r="25" fill="%23ff4081" opacity="0.6"/><circle cx="100" cy="140" r="35" fill="%23ad1457" opacity="0.7"/></svg>');
+    background-size: cover;
+  }
+  
+  .kids2-bg {
+    background: linear-gradient(135deg, #e0f2f1 0%, #b2dfdb 100%);
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="%23e0f2f1"/><circle cx="50" cy="50" r="20" fill="%2300bcd4" opacity="0.7"/><circle cx="150" cy="50" r="20" fill="%2300acc1" opacity="0.7"/><circle cx="100" cy="150" r="30" fill="%23006064" opacity="0.6"/></svg>');
+    background-size: cover;
+  }
+  
+  /* Property Card Backgrounds */
+  .property1-bg {
+    background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><rect width="300" height="300" fill="%23f5f5f5"/><rect x="50" y="100" width="200" height="100" fill="%23424242" opacity="0.1"/><polygon points="150,50 250,100 150,150 50,100" fill="%23616161" opacity="0.2"/></svg>');
+    background-size: cover;
+  }
+  
+  .property2-bg {
+    background: linear-gradient(135deg, #e8f5e8 0%, #c8e6c9 100%);
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><rect width="300" height="300" fill="%23e8f5e8"/><rect x="50" y="150" width="200" height="100" fill="%232e7d32" opacity="0.3"/><circle cx="150" cy="100" r="40" fill="%23388e3c" opacity="0.4"/></svg>');
+    background-size: cover;
+  }
+  
+  .property3-bg {
+    background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><rect width="300" height="300" fill="%23e3f2fd"/><rect x="75" y="75" width="150" height="150" fill="%232196f3" opacity="0.3"/><circle cx="150" cy="150" r="60" fill="%231976d2" opacity="0.5"/></svg>');
+    background-size: cover;
+  }
+  
+  .property4-bg {
+    background: linear-gradient(135deg, #e8f5e8 0%, #a5d6a7 100%);
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><rect width="300" height="300" fill="%23e8f5e8"/><polygon points="150,50 250,150 150,250 50,150" fill="%234caf50" opacity="0.4"/><rect x="100" y="100" width="100" height="100" fill="%23388e3c" opacity="0.3"/></svg>');
+    background-size: cover;
+  }
+  
+  /* Instagram Reel Backgrounds */
+  .reel-1 {
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="%23ff9a9e"/><rect x="20" y="20" width="160" height="160" rx="20" fill="%23fecfef" opacity="0.7"/></svg>');
+  }
+  
+  .reel-2 {
+    background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="%23a8edea"/><circle cx="100" cy="100" r="70" fill="%23fed6e3" opacity="0.8"/></svg>');
+  }
+  
+  .reel-3 {
+    background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="%23ffecd2"/><polygon points="100,30 170,100 100,170 30,100" fill="%23fcb69f" opacity="0.9"/></svg>');
+  }
+  
+  .reel-4 {
+    background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="%23ff9a56"/><rect x="40" y="40" width="120" height="120" rx="15" fill="%23ff6a88" opacity="0.8"/></svg>');
+  }
+  
+  .reel-5 {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="%23667eea"/><circle cx="100" cy="100" r="60" fill="%23764ba2" opacity="0.7"/></svg>');
+  }
+  
+  .reel-6 {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="%23f093fb"/><rect x="30" y="30" width="140" height="140" rx="20" fill="%23f5576c" opacity="0.6"/></svg>');
+  }
+  
+  .reel-7 {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="%234facfe"/><polygon points="100,20 180,100 100,180 20,100" fill="%2300f2fe" opacity="0.8"/></svg>');
+  }
+  
+  .reel-8 {
+    background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="%2343e97b"/><circle cx="100" cy="100" r="80" fill="%2338f9d7" opacity="0.9"/></svg>');
+  }
+  

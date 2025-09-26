@@ -1,0 +1,159 @@
+import { db } from "@repo/db/db";
+import { userFields } from "@repo/db/fields";
+import { caretakersOnProperties, properties, users } from "@repo/db/schema";
+import { ServerPageProps } from "@/utils/types";
+import { desc, eq } from "@repo/db/drizzle-orm";
+import {
+  Card,
+  Breadcrumb,
+  BreadcrumbItem,
+  Table,
+  TableHead,
+  TableRow,
+  TableHeadCell,
+  TableBody,
+  TableCell,
+  Button,
+} from "flowbite-react";
+import Link from "next/link";
+import React from "react";
+import Pagination from "@/components/Pagination";
+import { parseLimitOffset } from "@/utils/server-utils";
+import RemoveCaretakerButton from "./RemoveCaretakerButton";
+
+export default async function Page({ params, searchParams }: ServerPageProps) {
+  const { id } = await params;
+  const { limit, offset } = parseLimitOffset(await searchParams);
+
+  let idString = "";
+  if (id === undefined) {
+    idString = "";
+  } else if (typeof id === "string") {
+    idString = id;
+  } else {
+    idString = id[0];
+  }
+
+  const property = await db
+    .select({
+      id: properties.id,
+      propertyCode: properties.propertyCode,
+      propertyName: properties.propertyName,
+    })
+    .from(properties)
+    .where(eq(properties.id, idString))
+    .limit(1)
+    .then((res) => {
+      if (res.length === 0) {
+        throw new Error("Not Found");
+      }
+      return res[0];
+    })
+    .catch((err) => {
+      console.log("DB Error: ", err);
+      throw new Error("Database Error");
+    });
+
+  const data = await db
+    .select({
+      users: {
+        ...userFields,
+      },
+      caretakersOnProperties: {
+        caretakerId: caretakersOnProperties.caretakerId,
+        propertyId: caretakersOnProperties.propertyId,
+        createdBy: caretakersOnProperties.createdBy,
+        updatedBy: caretakersOnProperties.updatedBy,
+        adminCreatedBy: caretakersOnProperties.adminCreatedBy,
+        adminUpdatedBy: caretakersOnProperties.adminUpdatedBy,
+      },
+    })
+    .from(caretakersOnProperties)
+    .leftJoin(users, eq(caretakersOnProperties.caretakerId, users.id))
+    .where(eq(caretakersOnProperties.propertyId, idString))
+    .orderBy(desc(caretakersOnProperties.createdBy))
+    .limit(limit)
+    .offset(offset)
+    .catch((err) => {
+      console.log("DB Error: ", err);
+      throw new Error("Database Error");
+    });
+
+  return (
+    <div className="flex w-full flex-col">
+      <Card className="w-full bg-white">
+        <div className="space-between flex w-full flex-row items-center">
+          <div className="flex w-full flex-col gap-2">
+            <h5 className="text-xl font-bold tracking-tight text-gray-900 dark:text-white">
+              Caretakers - {property.propertyName}
+            </h5>
+
+            <Breadcrumb className="bg-white pb-3 dark:bg-gray-800">
+              <BreadcrumbItem href="/">Home</BreadcrumbItem>
+              <BreadcrumbItem href="/admin">Admin</BreadcrumbItem>
+              <BreadcrumbItem href="/admin/properties">
+                Properties
+              </BreadcrumbItem>
+              <BreadcrumbItem href={`/admin/properties/${idString}`}>
+                {property.propertyCode || property.id}
+              </BreadcrumbItem>
+              <BreadcrumbItem href="#">Caretakers</BreadcrumbItem>
+            </Breadcrumb>
+          </div>
+          <div className="flex">
+            <Link
+              href={`/admin/properties/${idString}/caretakers/new`}
+              className="cursor-pointer"
+            >
+              <Button className="min-w-36">
+                <span>Add Caretaker</span>
+              </Button>
+            </Link>
+          </div>
+        </div>
+
+        <div className="mx-auto w-[900px] overflow-x-auto rounded-xl bg-slate-100 p-5 dark:bg-gray-900">
+          <Table>
+            <TableHead>
+              <TableRow>
+                <TableHeadCell>S. No.</TableHeadCell>
+                <TableHeadCell>Name</TableHeadCell>
+                <TableHeadCell>Email</TableHeadCell>
+                <TableHeadCell>Phone Number</TableHeadCell>
+                <TableHeadCell>Actions</TableHeadCell>
+              </TableRow>
+            </TableHead>
+            <TableBody className="divide-y">
+              {data.map((item, index) => (
+                <TableRow
+                  className="bg-white dark:border-gray-700 dark:bg-gray-800"
+                  key={item.caretakersOnProperties.caretakerId}
+                >
+                  <TableCell>{offset + index + 1}</TableCell>
+                  <TableCell className="font-medium whitespace-nowrap text-gray-900 dark:text-white">
+                    {item.users?.firstName} {item.users?.lastName}
+                  </TableCell>
+                  <TableCell className="font-medium whitespace-nowrap text-gray-900 dark:text-white">
+                    {item.users?.email}
+                  </TableCell>
+                  <TableCell className="font-medium whitespace-nowrap text-gray-900 dark:text-white">
+                    {item.users?.mobileNumber}
+                  </TableCell>
+                  <TableCell>
+                    <div className="flex flex-row items-center gap-3">
+                      <RemoveCaretakerButton
+                        propertyId={property.id}
+                        userId={item.caretakersOnProperties.caretakerId}
+                      />
+                    </div>
+                  </TableCell>
+                </TableRow>
+              ))}
+            </TableBody>
+          </Table>
+        </div>
+        <Pagination />
+      </Card>
+    </div>
+  );
+}

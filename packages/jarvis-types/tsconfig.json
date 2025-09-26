@@ -1,0 +1,11 @@
+{
+    "extends": "@repo/typescript-config/base.json",
+    "include": [
+        "types"
+    ],
+    "compilerOptions": {
+        "verbatimModuleSyntax": false,
+        "allowImportingTsExtensions": true,
+        "emitDeclarationOnly": true
+    }
+}

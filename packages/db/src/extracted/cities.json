@@ -1,0 +1,58 @@
+[
+  {
+    "id": "182fafb7-6d7a-45d5-86d0-8e4e5ff07b60",
+    "city": "Hyderabad",
+    "slug": "telangana-hyderabad",
+    "stateId": "557662c9-cb94-4a74-ae9f-c7a88fb4d08e",
+    "featured": true,
+    "createdAt": "2024-07-02 08:32:39",
+    "updatedAt": "2024-07-06 14:53:12",
+    "weight": 100,
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "528b2f84-b6e7-46a3-bbfd-b72a22ff2b59",
+    "city": "Manoharabad",
+    "slug": "telangana-manoharabad",
+    "stateId": "557662c9-cb94-4a74-ae9f-c7a88fb4d08e",
+    "featured": false,
+    "createdAt": "2025-05-05 22:36:11",
+    "weight": 12,
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "2dac7988-18d6-4753-9b48-d07d7021aa0d",
+    "city": "Medchal",
+    "slug": "telangana-medchal",
+    "stateId": "557662c9-cb94-4a74-ae9f-c7a88fb4d08e",
+    "featured": false,
+    "createdAt": "2025-05-05 23:28:16",
+    "weight": 12,
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "45052057-7780-4fda-bdbc-ccf9147f6999",
+    "city": "Kucharam",
+    "slug": "telangana-kucharam",
+    "stateId": "557662c9-cb94-4a74-ae9f-c7a88fb4d08e",
+    "featured": false,
+    "createdAt": "2025-05-20 11:44:26",
+    "weight": 40,
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "f24fc0f9-2455-4c27-80ca-17459d822dbd",
+    "city": "Karimnagar",
+    "slug": "telangana-karimnagar",
+    "stateId": "557662c9-cb94-4a74-ae9f-c7a88fb4d08e",
+    "featured": false,
+    "createdAt": "2025-04-14 13:48:59",
+    "weight": 12,
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  }
+]

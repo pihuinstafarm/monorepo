@@ -1,0 +1,65 @@
+[
+  {
+    "id": "fc3edbce-4d7d-46a4-ac79-78d5b134d773",
+    "name": "Firm1",
+    "isActive": false,
+    "createdAt": "2024-08-20 06:33:55",
+    "updatedAt": "2024-08-20 06:33:55",
+    "adminCreatedBy": "ddda59da-c12f-467c-9e2f-9ae3a03bee1c",
+    "adminUpdatedBy": "ddda59da-c12f-467c-9e2f-9ae3a03bee1c"
+  },
+  {
+    "id": "0a11c51b-2e03-4631-bfca-8165fa0b0130",
+    "name": "Strict1",
+    "isActive": false,
+    "createdAt": "2024-08-20 06:33:55",
+    "updatedAt": "2024-08-20 06:33:55",
+    "adminCreatedBy": "ddda59da-c12f-467c-9e2f-9ae3a03bee1c",
+    "adminUpdatedBy": "ddda59da-c12f-467c-9e2f-9ae3a03bee1c"
+  },
+  {
+    "id": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "name": "ShortTerm Default",
+    "isActive": false,
+    "createdAt": "2024-12-30 12:07:11",
+    "updatedAt": "2025-02-24 10:51:15",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "dbdf0fbb-4238-40e3-a1fb-fc7ab392221d"
+  },
+  {
+    "id": "ddf4e3b6-fac8-44da-ad30-f43f94e9f68d",
+    "name": "Can Type one",
+    "isActive": false,
+    "createdAt": "2024-12-30 12:07:11",
+    "updatedAt": "2024-12-30 12:07:11",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "name": "LongTerm Default",
+    "isActive": false,
+    "createdAt": "2024-12-30 12:07:11",
+    "updatedAt": "2024-12-30 12:07:11",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "122f4bfa-88b2-4ef1-b618-49f2bb3fbc05",
+    "name": "Moderate1",
+    "isActive": false,
+    "createdAt": "2024-08-20 06:33:55",
+    "updatedAt": "2024-08-20 06:33:55",
+    "adminCreatedBy": "ddda59da-c12f-467c-9e2f-9ae3a03bee1c",
+    "adminUpdatedBy": "ddda59da-c12f-467c-9e2f-9ae3a03bee1c"
+  },
+  {
+    "id": "6acd0c8b-2f80-4b69-b48f-8f1900afcd0f",
+    "name": "Flexible1",
+    "isActive": false,
+    "createdAt": "2024-08-20 06:33:55",
+    "updatedAt": "2024-08-20 06:33:55",
+    "adminCreatedBy": "ddda59da-c12f-467c-9e2f-9ae3a03bee1c",
+    "adminUpdatedBy": "ddda59da-c12f-467c-9e2f-9ae3a03bee1c"
+  }
+]

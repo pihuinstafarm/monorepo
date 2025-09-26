@@ -1,0 +1,2901 @@
+[
+  {
+    "id": "db12ca29-3ae8-4a59-8acd-64e59b9811e7",
+    "gender": "Female",
+    "bankAccounts": [
+      {
+        "id": "5cae7cc7-7125-4230-abb7-7535de4c8a9d",
+        "bankAccountNumber": "50100706700115",
+        "bankName": "HDFC",
+        "bankAccountHolderName": "Jyothi Gaddipati",
+        "bankIfsc": "HDFC0000705",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Jyothi",
+    "lastName": "Gaddipati",
+    "mobileNumber": "9493362662",
+    "whatsappNumber": "9493362662",
+    "address": {
+      "area_name": "Shamshabad",
+      "city_name": "Hyderabad",
+      "address": "Kottur, Telangana 509325",
+      "state_name": "Telangana",
+      "latitude": "17.136020398473317",
+      "map_location": "https://maps.app.goo.gl/R7exdAHgtMPgWuzZA?g_st=iwb",
+      "longitude": "78.20576230922501"
+    },
+    "email": "mago+jyothigaddipati329@gmail.com",
+    "createdAt": "2024-09-09 13:43:14",
+    "updatedAt": "2024-09-09 13:43:14",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9"
+  },
+  {
+    "id": "e3ff8029-d352-4968-b831-ed3ca93f5ab4",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "c101f3c0-4867-42d4-aeeb-fb7b16b7e8c9",
+        "bankAccountNumber": null,
+        "bankName": null,
+        "bankAccountHolderName": "Manduva 2 undefined",
+        "bankIfsc": null,
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Manduva 2",
+    "mobileNumber": "9281185679",
+    "whatsappNumber": "9281185679",
+    "email": "mago+manduva2undefined811@gmail.com",
+    "createdAt": "2025-03-25 09:27:48",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "99b71249-cf1a-452a-aa42-8432a60d964a",
+    "gender": "Female",
+    "firstName": "Rooted Haven Owner",
+    "lastName": "Sarisha Reddy",
+    "mobileNumber": "8500079009",
+    "whatsappNumber": "8500079009",
+    "email": "mago+rootedhavenownersarishareddy193@gmail.com",
+    "createdAt": "2025-05-13 19:11:13",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "45c190fe-213d-40b9-bd29-9b50fe714030",
+    "gender": "Male",
+    "firstName": "GS Farms",
+    "lastName": "GS Owner",
+    "mobileNumber": "7013522569",
+    "whatsappNumber": "7013522569",
+    "email": "mago+gsfarmsgsowner117@gmail.com",
+    "createdAt": "2024-12-25 18:32:29",
+    "updatedAt": "2025-03-25 09:27:45",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "f861d68a-d6a7-46a1-b01b-89ffa03c70ee",
+    "gender": "Male",
+    "firstName": "Tribe Owner PA",
+    "lastName": "Shiva",
+    "mobileNumber": "9700449410",
+    "whatsappNumber": "9700449410",
+    "email": "mago+tribeownerpashiva560@gmail.com",
+    "createdAt": "2025-06-25 13:39:49",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "e1e35d45-2a95-476f-8bf6-17842456190c",
+    "gender": "Male",
+    "firstName": "Evika Retreat Owner ",
+    "lastName": "M Santosh Reddy",
+    "mobileNumber": "9959994464",
+    "whatsappNumber": "9959994464",
+    "email": "mago+evikaretreatownermsantoshreddy924@gmail.com",
+    "createdAt": "2025-06-18 16:57:52",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "fbbff2eb-10da-428e-8302-a2bd228ae167",
+    "gender": "Female",
+    "bankAccounts": [
+      {
+        "id": "89d36a23-797f-4dc3-859f-c170acf8a879",
+        "bankAccountNumber": "99997306373737",
+        "bankName": "HDFC",
+        "bankAccountHolderName": "Akshobya Yarlagadda Sai Sindhu",
+        "bankIfsc": "HDFC0004216",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Akshobya",
+    "lastName": "Yarlagadda Sai Sindhu",
+    "mobileNumber": "7306373737",
+    "whatsappNumber": "7306373737",
+    "address": {
+      "state_name": "Telangana",
+      "city_name": "Hyderabad",
+      "area_name": "Manikonda"
+    },
+    "email": "mago+akshobyayarlagaddasaisindhu196@gmail.com",
+    "createdAt": "2024-12-27 22:23:44",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "bf5ea4c0-f81f-4b9f-9f4c-7caba987974f",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "59c78434-e095-42a9-9a72-7ef9530f19cc",
+        "bankAccountNumber": "10190000496049",
+        "bankName": "Bhandhan Bank",
+        "bankAccountHolderName": "Poojitha Murali",
+        "bankIfsc": "BDBL0001608",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Poojitha",
+    "lastName": "Murali",
+    "mobileNumber": "8074293521",
+    "whatsappNumber": "8074293521",
+    "email": "mago+poojithamurali577@gmail.com",
+    "createdAt": "2024-12-25 18:32:29",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "38d1a347-df09-4354-b548-19fdcb86522d",
+    "gender": "Male",
+    "firstName": "Sri Sai Luxury Retreat",
+    "lastName": "Owner",
+    "mobileNumber": "9666688880",
+    "whatsappNumber": "9666688880",
+    "email": "mago+srisailuxuryretreatowner682@gmail.com",
+    "createdAt": "2025-05-15 10:56:57",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "4a54b328-85db-4250-8290-d6d2602c5f19",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "fe288dab-e5e4-40d7-b735-5ac78611d4e8",
+        "bankAccountNumber": "59212346666666",
+        "bankName": "HDFC",
+        "bankAccountHolderName": "Himavanth Rao",
+        "bankIfsc": "HDFC0000081",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Himavanth",
+    "lastName": "Rao",
+    "mobileNumber": "9608799999",
+    "whatsappNumber": "9949290000",
+    "address": {
+      "area_name": "Shamirpet",
+      "city_name": "Hyderabad",
+      "address": "the neem tree, 4-11,sri sai garden, near leonia, bomraspet,  500078",
+      "state_name": "Telangana",
+      "latitude": "17.574478129124767",
+      "map_location": "https://goo.gl/maps/LGiV7QKQkXU6rQVm6",
+      "longitude": "78.61722897892426"
+    },
+    "email": "mago+himavanthrao648@gmail.com",
+    "createdAt": "2024-07-04 17:38:39",
+    "updatedAt": "2024-07-09 13:00:13",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "6f9f2cdf-2255-40b5-b946-a6107278126e",
+    "gender": "Male",
+    "firstName": "Ayana Resort Owner",
+    "lastName": "Anirudh ",
+    "mobileNumber": "9949655550",
+    "whatsappNumber": "9949655550",
+    "email": "mago+ayanaresortowneranirudh328@gmail.com",
+    "createdAt": "2025-06-02 13:01:39",
+    "updatedAt": "2025-06-03 09:57:46",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "ac3c575b-06c6-4dfb-8472-ba1f04220135",
+    "gender": "Male",
+    "firstName": "Farm Air Native",
+    "lastName": "Prem",
+    "mobileNumber": "9000820002",
+    "whatsappNumber": "9000820002",
+    "email": "mago+farmairnativeprem37@gmail.com",
+    "createdAt": "2025-04-14 20:05:43",
+    "updatedAt": "2025-04-15 00:42:14",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "433a290b-0416-48c9-ba4e-e87399565f90"
+  },
+  {
+    "id": "a2be352c-ff77-4a99-a37f-4c657a1f04fd",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "24a0113e-5caa-449a-9dc5-f1539044936e",
+        "bankAccountNumber": "50412198241",
+        "bankName": "IDFC",
+        "bankAccountHolderName": "GVL Upendra",
+        "bankIfsc": "IDFB0081803",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "GVL",
+    "lastName": "Upendra",
+    "mobileNumber": "9346071616",
+    "whatsappNumber": "9346071616",
+    "address": {
+      "area_name": "Tukkaguda ORR Exit",
+      "city_name": "Hyderabad",
+      "address": "Maheshwaram, Telangana",
+      "state_name": "Telangana",
+      "latitude": "17.129865592108132",
+      "map_location": "https://maps.app.goo.gl/Wk8WRRbTFtK4YWx29?g_st=ic",
+      "longitude": "78.46571999573196"
+    },
+    "email": "mago+gvlupendra765@gmail.com",
+    "createdAt": "2024-07-04 21:21:37",
+    "updatedAt": "2025-03-25 09:27:52",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "e1519ca1-44f1-4f6a-a78f-02c9d639fc39",
+    "gender": "Male",
+    "firstName": "Gopi",
+    "lastName": "Spyros Owner",
+    "mobileNumber": "912164776",
+    "whatsappNumber": "912164776",
+    "email": "mago+gopispyrosowner574@gmail.com",
+    "createdAt": "2025-03-01 21:51:43",
+    "adminCreatedBy": "433a290b-0416-48c9-ba4e-e87399565f90",
+    "adminUpdatedBy": "433a290b-0416-48c9-ba4e-e87399565f90"
+  },
+  {
+    "id": "2b628b8c-84ab-4ac3-bfa1-e765c2fe8e56",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "efa04f5f-88f0-4022-9841-c0c7ebd567fb",
+        "bankAccountNumber": "50200069330800",
+        "bankName": "HDFC",
+        "bankAccountHolderName": "Koha Consultants Private Limited",
+        "bankIfsc": "HDFC0000968",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Koha Consultants",
+    "lastName": "Private Limited",
+    "mobileNumber": "9866046164",
+    "whatsappNumber": "9866046164",
+    "email": "mago+kohaconsultantsprivatelimited381@gmail.com",
+    "createdAt": "2025-02-07 13:02:40",
+    "updatedAt": "2025-02-07 17:16:41",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9"
+  },
+  {
+    "id": "3720f9d7-5b83-4f78-b179-74638cffafc6",
+    "gender": "Male",
+    "firstName": "Devisetty ",
+    "lastName": "Yeswanth",
+    "mobileNumber": "9666793915",
+    "whatsappNumber": "9666793915",
+    "email": "yeswanth@instafarms.in",
+    "createdAt": "2025-02-07 01:19:57",
+    "adminCreatedBy": "ddda59da-c12f-467c-9e2f-9ae3a03bee1c",
+    "adminUpdatedBy": "ddda59da-c12f-467c-9e2f-9ae3a03bee1c"
+  },
+  {
+    "id": "941715fc-facb-4aad-8046-96be0227cfbf",
+    "gender": "Female",
+    "bankAccounts": [
+      {
+        "id": "d65c61cf-29d5-4178-b029-0493fe0ff054",
+        "bankAccountNumber": "8886123535",
+        "bankName": "Kotak Mahindra",
+        "bankAccountHolderName": "Usha Rani",
+        "bankIfsc": "KKBK0007457",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Usha",
+    "lastName": "Rani",
+    "mobileNumber": "8886123535",
+    "whatsappNumber": "8886123535",
+    "email": "mago+usharani915@gmail.com",
+    "createdAt": "2024-09-09 14:32:44",
+    "updatedAt": "2024-09-09 14:32:44",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9"
+  },
+  {
+    "id": "66a019f7-6b48-46ca-9688-5cabcbbe7d6e",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "bff3dd54-45b1-44e6-8caa-f94f95bb2b69",
+        "bankAccountNumber": "50200094794986",
+        "bankName": "HDFC",
+        "bankAccountHolderName": "Vanaam Shiva Reddy",
+        "bankIfsc": "HDFC0000042",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Vanaam",
+    "lastName": "Shiva Reddy",
+    "mobileNumber": "9573661487",
+    "whatsappNumber": "9573661487",
+    "email": "mago+vanaamshivareddy736@gmail.com",
+    "createdAt": "2024-12-27 21:23:16",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "eb6fc8ac-b743-49b5-a847-907c120d6251",
+    "gender": "Male",
+    "firstName": "Atman",
+    "lastName": "Ran Vijay",
+    "mobileNumber": "9959091950",
+    "whatsappNumber": "9959091950",
+    "email": "mago+atmanranvijay77@gmail.com",
+    "createdAt": "2025-03-01 21:51:43",
+    "updatedAt": "2025-03-25 09:27:50",
+    "adminCreatedBy": "433a290b-0416-48c9-ba4e-e87399565f90",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "5b0214e0-3925-46eb-90de-05884aabe3b2",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "8aa950a4-1983-4866-810a-aa5879f315b1",
+        "bankAccountNumber": null,
+        "bankName": null,
+        "bankAccountHolderName": "Ranch Srinivas Myana",
+        "bankIfsc": null,
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Ranch",
+    "lastName": "Srinivas Myana",
+    "mobileNumber": "9550044866",
+    "whatsappNumber": "9550044866",
+    "email": "mago+ranchsrinivasmyana176@gmail.com",
+    "createdAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "c7a18f26-0e89-4e08-92c6-e4464d60261d",
+    "gender": "Male",
+    "firstName": "Siddiqui Cozy Owner",
+    "lastName": "Hamid Siddiqui",
+    "mobileNumber": "9849069306",
+    "whatsappNumber": "9849069306",
+    "email": "mago+siddiquicozyownerhamidsiddiqui775@gmail.com",
+    "createdAt": "2025-07-18 10:26:32",
+    "updatedAt": "2025-07-18 08:27:10",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "4d7caacc-f3f7-4133-9faa-bc949de0192a",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "2b101c7f-bf93-4739-9b35-b0c15c293198",
+        "bankAccountNumber": "860310110001505",
+        "bankName": "Bank of India",
+        "bankAccountHolderName": "Acasa Desai",
+        "bankIfsc": "BKID0008603",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Acasa",
+    "lastName": "Desai",
+    "mobileNumber": "9849006780",
+    "whatsappNumber": "9849006780",
+    "address": {
+      "area_name": "Medchal",
+      "city_name": "Hyderabad",
+      "address": "PFR6+8JQ, Jeedipally, Telangana 501401",
+      "state_name": "Telangana",
+      "latitude": "17.74094660722525",
+      "map_location": "https://maps.app.goo.gl/D1hY4kHcPvJkao6t5?g_st=ic",
+      "longitude": "78.46160681349284"
+    },
+    "email": "mago+acasadesai891@gmail.com",
+    "createdAt": "2024-07-05 11:01:15",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "907ef274-3ca8-481a-9b75-25a36036e0e5",
+    "gender": "Male",
+    "firstName": "SA Farms",
+    "lastName": "Gafaar Baig",
+    "mobileNumber": "9703328286",
+    "whatsappNumber": "9703328286",
+    "email": "mago+safarmsgafaarbaig895@gmail.com",
+    "createdAt": "2025-04-03 20:49:42",
+    "updatedAt": "2025-04-03 20:26:48",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "612a040f-edb8-4d91-9568-a9847aa37db5",
+    "gender": "Female",
+    "bankAccounts": [
+      {
+        "id": "7a2435b9-d34c-450c-aed7-b6adca17a83c",
+        "bankAccountNumber": "00000020374067051",
+        "bankName": "SBI",
+        "bankAccountHolderName": "Syna Pearl Syamala Gaddipati",
+        "bankIfsc": "SBIN0002769",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Syna Pearl",
+    "lastName": "Syamala Gaddipati",
+    "mobileNumber": "9440992999",
+    "whatsappNumber": "9440992999",
+    "email": "mago+synapearlsyamalagaddipati104@gmail.com",
+    "createdAt": "2024-08-12 15:19:34",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "9b09c5d1-354e-4b2a-a15e-282142851d3a",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "0a79e653-d8ec-42bc-8e9e-7d02fc8be3b7",
+        "bankAccountNumber": null,
+        "bankName": null,
+        "bankAccountHolderName": "Almond Grove Sujneet Reddy",
+        "bankIfsc": null,
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Almond Grove",
+    "lastName": "Sujneet Reddy",
+    "mobileNumber": "99666 95333",
+    "whatsappNumber": "99666 95333",
+    "email": "mago+almondgrovesujneetreddy819@gmail.com",
+    "createdAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "cb6888e1-16a4-49a3-9282-54c8f24202d9",
+    "gender": "Female",
+    "bankAccounts": [
+      {
+        "id": "80764e52-aa58-4baa-85b1-1c48a9327eba",
+        "bankAccountNumber": "33390967964",
+        "bankName": "SBI",
+        "bankAccountHolderName": "Sukriti Sumathi",
+        "bankIfsc": "SBIN0016524",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Sukriti",
+    "lastName": "Sumathi",
+    "mobileNumber": "9885727269",
+    "whatsappNumber": "9885727269",
+    "address": {
+      "state_name": "Telangana",
+      "city_name": "Hyderabad",
+      "area_name": "Manikonda"
+    },
+    "email": "mago+sukritisumathi68@gmail.com",
+    "createdAt": "2024-12-27 22:23:44",
+    "updatedAt": "2025-03-25 09:27:45",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "20628d81-3502-478c-be66-80bf889c4e97",
+    "gender": "Female",
+    "bankAccounts": [
+      {
+        "id": "24276a1c-3eae-41de-bdb7-0c007ae15be1",
+        "bankAccountNumber": "33390967964",
+        "bankName": "SBI",
+        "bankAccountHolderName": "Sukriti Sumathi",
+        "bankIfsc": "SBIN0016524",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Sukriti",
+    "lastName": "Sumathi",
+    "mobileNumber": "9585727269",
+    "whatsappNumber": "9885727269",
+    "address": {
+      "state_name": "Telangana",
+      "city_name": "Hyderabad",
+      "area_name": "TSPA"
+    },
+    "email": "mago+sukritisumathi609@gmail.com",
+    "createdAt": "2024-12-27 22:23:44",
+    "updatedAt": "2025-03-25 09:27:45",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "ce1d3799-25b1-4675-be32-e57e0fcddd63",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "fab213fc-1397-4826-96ca-2fd0c788dd39",
+        "bankAccountNumber": null,
+        "bankName": null,
+        "bankAccountHolderName": "Golden Serene Supervisor Durga Kalyan",
+        "bankIfsc": null,
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Golden Serene Supervisor",
+    "lastName": "Durga Kalyan",
+    "mobileNumber": "9849402249",
+    "whatsappNumber": "9849402249",
+    "email": "mago+goldenserenesupervisordurgakalyan498@gmail.com",
+    "createdAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "408adfc0-478b-4333-bf1e-1f15d38303af",
+    "gender": "Female",
+    "firstName": "Bindu",
+    "lastName": "Instafarms",
+    "mobileNumber": "8019127474",
+    "whatsappNumber": "8019127474",
+    "email": "bindu@instafarms.in",
+    "createdAt": "2025-06-06 18:12:34",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "3b6a5538-4fa1-4ff8-bf7a-1ef356beda15",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "635fd0ab-8b17-45f2-a936-99cbeb81ad77",
+        "bankAccountNumber": "917010048565374",
+        "bankName": "Axis Bank",
+        "bankAccountHolderName": "Pannala Bal Reddy",
+        "bankIfsc": "UTIB0004214",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Pannala",
+    "lastName": "Bal Reddy",
+    "mobileNumber": "9885111228",
+    "whatsappNumber": "9885111228",
+    "address": {
+      "area_name": "Kollur",
+      "city_name": "Hyderabad",
+      "address": "GHR Callisto, Janwada, Village, Hyderabad, Telangana 500075",
+      "state_name": "Telangana",
+      "latitude": "17.4198692436438",
+      "map_location": "https://maps.app.goo.gl/tCcsjYiuvAkWnajb6?g_st=ic",
+      "longitude": "78.2500019558214"
+    },
+    "email": "mago+pannalabalreddy545@gmail.com",
+    "createdAt": "2024-07-05 11:01:15",
+    "updatedAt": "2024-07-05 11:01:15",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "70e079eb-6d06-4fa9-8f44-11e89acd8705",
+    "gender": "Female",
+    "bankAccounts": [
+      {
+        "id": "f24ebdd3-96ff-46ab-ae6d-bb8cb1a9f9ed",
+        "bankAccountNumber": null,
+        "bankName": null,
+        "bankAccountHolderName": "Vihari Padmaja",
+        "bankIfsc": null,
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Vihari",
+    "lastName": "Padmaja",
+    "mobileNumber": "9908088233",
+    "whatsappNumber": "undefined",
+    "email": "mago+viharipadmaja36@gmail.com",
+    "createdAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "4f28ba7e-8957-4195-9680-f104e9e61ddc",
+    "gender": "Male",
+    "firstName": "Essence",
+    "lastName": "Anoop",
+    "mobileNumber": "7893692425",
+    "whatsappNumber": "7893692425",
+    "email": "mago+essenceanoop80@gmail.com",
+    "createdAt": "2025-03-01 21:51:43",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "433a290b-0416-48c9-ba4e-e87399565f90",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "bed015ab-7623-4a28-ac33-ac292a428fad",
+    "gender": "Male",
+    "firstName": "Rhythm Owner",
+    "lastName": "Rahul",
+    "mobileNumber": "9849496677",
+    "whatsappNumber": "9849496677",
+    "email": "mago+rhythmownerrahul291@gmail.com",
+    "createdAt": "2025-05-13 18:56:48",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "b8e7507b-4057-44bb-b35d-017cb655389f",
+    "gender": "Female",
+    "bankAccounts": [
+      {
+        "id": "719b49a8-3b5a-47d7-b578-49e92d9ed992",
+        "bankAccountNumber": "50100425311632",
+        "bankName": "HDFC",
+        "bankAccountHolderName": "Aashi Pooja",
+        "bankIfsc": "HDFC0004064",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Aashi",
+    "lastName": "Pooja",
+    "mobileNumber": "9063297100",
+    "whatsappNumber": "undefined",
+    "address": {
+      "area_name": "Chityala",
+      "city_name": "Hyderabad",
+      "address": "Aashi, Hyderabad, Telangana 508114",
+      "state_name": "Telangana",
+      "latitude": "17.234352841925627",
+      "map_location": "https://goo.gl/maps/eJ6ZN46Bsoeni6Q28",
+      "longitude": "79.13870617116427"
+    },
+    "email": "mago+aashipooja369@gmail.com",
+    "createdAt": "2024-07-04 21:21:37",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "f6ad8a0e-2127-4a0f-9ff3-0d1693a45811",
+    "gender": "Male",
+    "firstName": "Petal of udaipur",
+    "lastName": "Avinash Reddy Guduru",
+    "mobileNumber": "9000333913",
+    "whatsappNumber": "9000333913",
+    "email": "mago+petalofudaipuravinashreddyguduru980@gmail.com",
+    "createdAt": "2025-04-01 21:30:47",
+    "updatedAt": "2025-04-01 20:50:56",
+    "adminCreatedBy": "433a290b-0416-48c9-ba4e-e87399565f90",
+    "adminUpdatedBy": "433a290b-0416-48c9-ba4e-e87399565f90"
+  },
+  {
+    "id": "418a20cf-402c-49ab-ba0a-40d8420dffa0",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "2b24535b-823c-481a-af89-4f274bc827b2",
+        "bankAccountNumber": "99900019821974",
+        "bankName": "HDFC",
+        "bankAccountHolderName": "Forest Nest ",
+        "bankIfsc": "HDFC0000512",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Forest Nest",
+    "lastName": "",
+    "mobileNumber": "8886990099",
+    "whatsappNumber": "8886990099",
+    "address": {
+      "area_name": "Kondapochama",
+      "city_name": "Hyderabad",
+      "address": "Mulug, Telangana",
+      "state_name": "Telangana",
+      "latitude": "17.70493334162995",
+      "map_location": "https://maps.app.goo.gl/F1M1FckxtB56W5Kp9?g_st=ic",
+      "longitude": "78.73289682458086"
+    },
+    "email": "mago+forestnest67@gmail.com",
+    "createdAt": "2024-07-05 11:01:15",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "3b9de164-f291-4d79-936a-11ba4de5fdd9",
+    "gender": "Female",
+    "firstName": "Eden Wooods Owner",
+    "lastName": "Chandana",
+    "mobileNumber": "7207507222",
+    "whatsappNumber": "7207507222",
+    "email": "mago+edenwooodsownerchandana19@gmail.com",
+    "createdAt": "2025-07-04 17:42:35",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "9bfa44bc-0dd6-43b5-8525-08f33539bd28",
+    "gender": "Male",
+    "firstName": "Agastya Farms",
+    "lastName": "Owner",
+    "mobileNumber": "8790678444",
+    "whatsappNumber": "8790678444",
+    "email": "mago+agastyafarmsowner387@gmail.com",
+    "createdAt": "2025-05-12 18:39:47",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "e454fe8c-2c2e-4ca4-8ee5-7b870d868fa6",
+    "gender": "Male",
+    "firstName": "Aarish",
+    "lastName": "Naveen Reddy",
+    "mobileNumber": "9849000369",
+    "whatsappNumber": "9849000369",
+    "email": "mago+aarishnaveenreddy516@gmail.com",
+    "createdAt": "2025-03-01 21:51:43",
+    "updatedAt": "2025-03-25 09:28:02",
+    "adminCreatedBy": "433a290b-0416-48c9-ba4e-e87399565f90",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "d2fca46d-24ec-4edf-ab50-f0504eaf1a78",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "4f030958-2ebf-4676-a524-8907483e4a67",
+        "bankAccountNumber": "919010050075047",
+        "bankName": "Axis Bank",
+        "bankAccountHolderName": "Smira Hari Kanth",
+        "bankIfsc": "UTIB0001134",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Smira",
+    "lastName": "Hari Kanth",
+    "mobileNumber": "9959742565",
+    "whatsappNumber": "9959742565",
+    "address": {
+      "area_name": "Tukkaguda ORR Exit",
+      "city_name": "Hyderabad",
+      "address": "5G34+J5P Smira infra, Unnamed Road, Lemoor, Telangana 501359",
+      "state_name": "Telangana",
+      "latitude": "17.154306308491293",
+      "map_location": "https://goo.gl/maps/E6ZcvmJf4K4ybkCF6",
+      "longitude": "78.50549658650716"
+    },
+    "email": "mago+smiraharikanth34@gmail.com",
+    "createdAt": "2024-07-05 11:01:15",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "369c3293-53a1-4568-a040-017c74bb7751",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "1b6a2b36-b119-4811-a76c-642d55ffd9bc",
+        "bankAccountNumber": "100006217768",
+        "bankName": "IndusInd",
+        "bankAccountHolderName": "Raman Bhasker",
+        "bankIfsc": "INDB0000090",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Raman",
+    "lastName": "Bhasker",
+    "mobileNumber": "9988664020",
+    "whatsappNumber": "9988664020",
+    "address": {
+      "city_name": "",
+      "address": "E-51, Phase 8"
+    },
+    "email": "bhasker80@gmail.com",
+    "updatedAt": "2024-10-24 08:12:46",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "d685b168-bd98-4bb4-b341-af3c4ad32542",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "fe09d33f-2d36-4a9b-8a88-cd0a18103ed3",
+        "bankAccountNumber": "777705290204",
+        "bankName": null,
+        "bankAccountHolderName": "Arka Ravi Madhira",
+        "bankIfsc": null,
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Arka",
+    "lastName": "Ravi Madhira",
+    "mobileNumber": "9848076495",
+    "whatsappNumber": "9848076495",
+    "address": {
+      "state_name": "Telangana",
+      "city_name": "Hyderabad",
+      "area_name": "Shamshabad"
+    },
+    "email": "mago+arkaravimadhira700@gmail.com",
+    "createdAt": "2024-12-28 23:05:52",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "b3805301-2246-468a-a254-d2484507d9b0",
+    "gender": "Male",
+    "firstName": "Crest",
+    "lastName": "Sai Charan Reddy",
+    "mobileNumber": "9533359484",
+    "whatsappNumber": "9533359484",
+    "email": "mago+crestsaicharanreddy925@gmail.com",
+    "createdAt": "2025-03-01 21:51:43",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "433a290b-0416-48c9-ba4e-e87399565f90",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "1dd3f325-b54f-4261-b638-88615b225692",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "94f42e6f-c704-4d92-b770-68eeffbf2575",
+        "bankAccountNumber": "00000042331687119",
+        "bankName": "SBI",
+        "bankAccountHolderName": "Eco Supervisor Vasu Dev Reddy",
+        "bankIfsc": "SBIN0020089",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Eco Supervisor",
+    "lastName": "Vasu Dev Reddy",
+    "mobileNumber": "9849206673",
+    "whatsappNumber": "9849206673",
+    "address": {
+      "area_name": "Chevella",
+      "city_name": "Hyderabad",
+      "address": "Chevella, Telangana",
+      "state_name": "Telangana",
+      "latitude": "17.29062925355495",
+      "map_location": "https://maps.app.goo.gl/bfmqJYr1URE85xZv7?g_st=ic",
+      "longitude": "78.17089799573564"
+    },
+    "email": "mago+ecosupervisorvasudevreddy844@gmail.com",
+    "createdAt": "2024-07-22 16:47:27",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "58d4edd1-eaa5-4078-8db0-52690f3223a5",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "8ab98e70-18c3-4252-9f9c-bcd08f783e59",
+        "bankAccountNumber": "80980100003388",
+        "bankName": "Bank of Baroda",
+        "bankAccountHolderName": "Sunny Cliff Srikara Reddy",
+        "bankIfsc": "BAR0VJBUND",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Sunny Cliff",
+    "lastName": "Srikara Reddy",
+    "mobileNumber": "9848589123",
+    "whatsappNumber": "9848589123",
+    "address": {
+      "area_name": "TSPA",
+      "city_name": "Hyderabad",
+      "address": "Moinabad, Telangana 501504",
+      "state_name": "Telangana",
+      "latitude": "17.29294030032085",
+      "map_location": "https://maps.google.com/?q=17.292843,78.287605",
+      "longitude": "78.28762645340717"
+    },
+    "email": "mago+sunnycliffsrikarareddy305@gmail.com",
+    "createdAt": "2024-07-08 14:15:19",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "43427709-5dba-47ba-ba25-1a8e5ea58aee",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "eaef54cb-65ed-41b1-8cb7-56dab2277423",
+        "bankAccountNumber": "631201502396",
+        "bankName": "ICICI Bank",
+        "bankAccountHolderName": "Prego Panduranga Rao",
+        "bankIfsc": "ICIC0001806",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Prego",
+    "lastName": "Panduranga Rao",
+    "mobileNumber": "9103599999",
+    "whatsappNumber": "9103599999",
+    "address": {
+      "area_name": "Tukkaguda ORR Exit",
+      "city_name": "Hyderabad",
+      "address": "Kandukur, Telangana 501359",
+      "state_name": "Telangana",
+      "latitude": "17.153330473972737",
+      "map_location": "https://maps.app.goo.gl/kyMqANr2DYmido2N9?g_st=ic",
+      "longitude": "78.49892110922538"
+    },
+    "email": "mago+pregopandurangarao759@gmail.com",
+    "createdAt": "2024-07-08 14:15:19",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "e68fd723-36a5-4618-9646-5f659279fe80",
+    "gender": "Female",
+    "firstName": "Vanya Farms",
+    "lastName": "Lakshmi Pulipati",
+    "mobileNumber": "9705343282",
+    "whatsappNumber": "9705343282",
+    "email": "mago+vanyafarmslakshmipulipati898@gmail.com",
+    "createdAt": "2025-05-13 17:44:20",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "c2291953-3d65-49f2-b550-2f790cd2819f",
+    "gender": "Male",
+    "firstName": "Manduva",
+    "lastName": "Owner",
+    "mobileNumber": "928118567",
+    "whatsappNumber": "928118567",
+    "email": "mago+manduvaowner39@gmail.com",
+    "createdAt": "2025-03-01 21:51:43",
+    "adminCreatedBy": "433a290b-0416-48c9-ba4e-e87399565f90",
+    "adminUpdatedBy": "433a290b-0416-48c9-ba4e-e87399565f90"
+  },
+  {
+    "id": "02504bc2-1c43-480e-812d-3e65150e2422",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "fe17ef24-f549-4e58-ac78-97aef032696f",
+        "bankAccountNumber": "007601531654",
+        "bankName": "ICICI Bank",
+        "bankAccountHolderName": "Tranquil Reddy",
+        "bankIfsc": "ICIC0000076",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Tranquil",
+    "lastName": "Reddy",
+    "mobileNumber": "9949474337",
+    "whatsappNumber": "9949474337",
+    "address": {
+      "area_name": "TSPA",
+      "city_name": "Hyderabad",
+      "address": "Bakaram Jagir, Telangana 501504",
+      "state_name": "Telangana",
+      "latitude": "17.30018866066165",
+      "map_location": "https://goo.gl/maps/dLcumGdZNz4NB1YJ8",
+      "longitude": "78.30896267116428"
+    },
+    "email": "mago+tranquilreddy561@gmail.com",
+    "createdAt": "2024-07-08 11:22:59",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "9856c404-f6a7-48bb-941b-5aa8179de21f",
+    "gender": "Female",
+    "bankAccounts": [
+      {
+        "id": "88612baf-46be-4909-bf56-a5121d68a07d",
+        "bankAccountNumber": "50200056151360",
+        "bankName": "HDFC",
+        "bankAccountHolderName": "Syna Pearl Syamala Gaddipati",
+        "bankIfsc": "HDFC0000968",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Syna Pearl",
+    "lastName": "Syamala Gaddipati",
+    "mobileNumber": "6740992999",
+    "whatsappNumber": "9440992999",
+    "address": {
+      "area_name": "Shamshabad",
+      "city_name": "Hyderabad",
+      "address": "Plot No 32, Syna Amado Cooperative Society, Eadulpally Nagulapalle Post, Nandigamma Mandal (Near, Kothur, Telangana 509216",
+      "state_name": "Telangana",
+      "latitude": "17.135187005018256",
+      "map_location": "https://maps.app.goo.gl/if7UmSsghTrCeiew8?g_st=ic",
+      "longitude": " 78.21472136931423"
+    },
+    "email": "mago+synapearlsyamalagaddipati448@gmail.com",
+    "createdAt": "2024-07-05 11:01:15",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "d0beecf9-fdaa-455e-93d9-c3e4548612be",
+    "gender": "Male",
+    "firstName": "Akshay",
+    "lastName": "H",
+    "mobileNumber": "9284606950",
+    "whatsappNumber": "9284606950",
+    "email": "akshay@instafarms.in",
+    "createdAt": "2025-05-17 15:28:57",
+    "adminCreatedBy": "ddda59da-c12f-467c-9e2f-9ae3a03bee1c",
+    "adminUpdatedBy": "ddda59da-c12f-467c-9e2f-9ae3a03bee1c"
+  },
+  {
+    "id": "e7d09c5a-9ce0-4d87-8337-44998261a806",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "926146e3-d8e4-4f89-9de9-406bcbff9f35",
+        "bankAccountNumber": "20192989763",
+        "bankName": "SBI",
+        "bankAccountHolderName": "Durga Kalyan Chakravarthy",
+        "bankIfsc": "SBIN0015780",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Durga Kalyan",
+    "lastName": "Chakravarthy",
+    "mobileNumber": "9849178388",
+    "whatsappNumber": "9849178388",
+    "address": {
+      "area_name": "Shamirpet",
+      "city_name": "Hyderabad",
+      "address": " Nagireddypally, Mulug, Telangana 502279",
+      "state_name": "Telangana",
+      "latitude": "17.741654152599292",
+      "map_location": "https://maps.app.goo.gl/Vj4i6nVnsMFLxq9k8?g_st=iw",
+      "longitude": "78.60872800923887"
+    },
+    "email": "mago+durgakalyanchakravarthy981@gmail.com",
+    "createdAt": "2024-07-04 21:21:37",
+    "updatedAt": "2024-07-08 14:15:19",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "1758e2bc-6fe4-4f69-8135-15321e358acc",
+    "gender": "Male",
+    "firstName": "Farmstay Fusion",
+    "lastName": "Yash",
+    "mobileNumber": "9391457585",
+    "whatsappNumber": "9391457585",
+    "email": "mago+farmstayfusionyash602@gmail.com",
+    "createdAt": "2025-04-22 15:05:23",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "81ac883b-7a72-4fab-821a-6a19dff2333c",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "c9a68ed4-ffa2-48aa-bb71-c40b6b382304",
+        "bankAccountNumber": "50100521960792",
+        "bankName": "HDFC",
+        "bankAccountHolderName": "T farms Mahesh Kumar Tiwari",
+        "bankIfsc": "HDFC0000404",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "T farms",
+    "lastName": "Mahesh Kumar Tiwari",
+    "mobileNumber": "9392454427",
+    "whatsappNumber": "9392454427",
+    "address": {
+      "area_name": "Medchal",
+      "city_name": "Hyderabad",
+      "address": "4, Jeedipally, Telangana 502336",
+      "state_name": "Telangana",
+      "latitude": "17.739924995044326",
+      "map_location": "https://goo.gl/maps/kwS7SMbC3szwXUmr9",
+      "longitude": "78.46135096931424"
+    },
+    "email": "mago+tfarmsmaheshkumartiwari637@gmail.com",
+    "createdAt": "2024-07-05 11:01:15",
+    "updatedAt": "2025-03-25 09:27:48",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "84cd4ebf-f4b2-4021-bbb3-20c8c0dc65e7",
+    "gender": "Female",
+    "bankAccounts": [
+      {
+        "id": "313e8313-64a1-4e6a-a967-4fc9e315de3b",
+        "bankAccountNumber": "50200055331676",
+        "bankName": "HDFC",
+        "bankAccountHolderName": "Payyavula Harika",
+        "bankIfsc": "HDFC0000968",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Payyavula",
+    "lastName": "Harika",
+    "mobileNumber": "8566046164",
+    "whatsappNumber": "9866046164",
+    "address": {
+      "area_name": "Tukkaguda ORR Exit",
+      "city_name": "Hyderabad",
+      "address": "Amangal, Telangana 509358",
+      "state_name": "Telangana",
+      "latitude": "16.988738687104536",
+      "map_location": "https://maps.app.goo.gl/bgdj1BwttBn6pTX76?g_st=ic",
+      "longitude": "78.5210238668931"
+    },
+    "email": "mago+payyavulaharika203@gmail.com",
+    "createdAt": "2024-07-05 11:01:15",
+    "updatedAt": "2024-07-05 11:01:15",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "b9818528-edca-4d85-8bec-d9e5ccb495ef",
+    "gender": "Male",
+    "firstName": "Suchin Tranquil Owner",
+    "lastName": "Ravi",
+    "mobileNumber": "9704433033",
+    "whatsappNumber": "9704433033",
+    "email": "mago+suchintranquilownerravi295@gmail.com",
+    "createdAt": "2025-06-25 13:37:03",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "378bd22f-61a9-4e39-86bb-46583968e7c2",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "473eec80-8690-400e-a9c1-4c88e15d310c",
+        "bankAccountNumber": null,
+        "bankName": null,
+        "bankAccountHolderName": "Satwa Sreedhar",
+        "bankIfsc": null,
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Satwa",
+    "lastName": "Sreedhar",
+    "mobileNumber": "9440889606",
+    "whatsappNumber": "9440889606",
+    "email": "mago+satwasreedhar592@gmail.com",
+    "createdAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "8d51423b-aed1-4ee0-94e7-3e9139c976bb",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "b0888b1f-83fe-49ce-9a23-2909df5b57fb",
+        "bankAccountNumber": "008010101965856",
+        "bankName": "Axis Bank",
+        "bankAccountHolderName": "BeatBox Santosh Rapeti",
+        "bankIfsc": "UTIB0000008",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "BeatBox",
+    "lastName": "Santosh Rapeti",
+    "mobileNumber": "9291500900",
+    "whatsappNumber": "9291500900",
+    "email": "mago+beatboxsantoshrapeti137@gmail.com",
+    "createdAt": "2024-12-27 22:23:44",
+    "updatedAt": "2025-03-25 09:27:50",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "a6533410-24b7-432e-b51c-078ba5170a51",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "28ddf841-a3b4-447a-8829-386b65226902",
+        "bankAccountNumber": null,
+        "bankName": null,
+        "bankAccountHolderName": "Aura Supervisor Chaitanya",
+        "bankIfsc": null,
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Aura Supervisor",
+    "lastName": "Chaitanya",
+    "mobileNumber": "8885555544",
+    "whatsappNumber": "8885555544",
+    "email": "mago+aurasupervisorchaitanya548@gmail.com",
+    "createdAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "90369a14-b03e-4bc4-a61b-9a0c738996ee",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "1e8e71f3-88fd-4aad-a847-fb8d652e66e1",
+        "bankAccountNumber": "006901519378",
+        "bankName": "ICICI Bank",
+        "bankAccountHolderName": "Urvi Srinivasa Rao",
+        "bankIfsc": "ICIC0000069",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Urvi",
+    "lastName": "Srinivasa Rao",
+    "mobileNumber": "9676112345",
+    "whatsappNumber": "9676112345",
+    "address": {
+      "area_name": "Shamshabad",
+      "city_name": "Hyderabad",
+      "address": "46P4+QG, Mamidipalli, Telangana 509325",
+      "state_name": "Telangana",
+      "latitude": "17.13609216638682",
+      "map_location": "https://maps.app.goo.gl/R7exdAHgtMPgWuzZA?g_st=iwb",
+      "longitude": "78.20579449573218"
+    },
+    "email": "mago+urvisrinivasarao42@gmail.com",
+    "createdAt": "2024-07-08 14:15:19",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "322118f0-5a9c-4d88-8601-84c683bdde7b",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "69378af7-2433-4591-9113-7ebfc1242904",
+        "bankAccountNumber": null,
+        "bankName": null,
+        "bankAccountHolderName": "Spyros Gopi",
+        "bankIfsc": null,
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Spyros",
+    "lastName": "Gopi",
+    "mobileNumber": "9121647765",
+    "whatsappNumber": "9121647765",
+    "email": "mago+spyrosgopi591@gmail.com",
+    "createdAt": "2025-03-25 09:27:50",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "f2451126-bdef-4085-a87d-161558f66d61",
+    "gender": "Male",
+    "firstName": "Pranay Serene Owner",
+    "lastName": "Giridhar Reddy",
+    "mobileNumber": "9959286888",
+    "whatsappNumber": "9959286888",
+    "email": "mago+pranaysereneownergiridharreddy921@gmail.com",
+    "createdAt": "2025-07-02 18:29:28",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "3a0483c3-11ea-492f-a9b5-cf9d7de41b33",
+    "gender": "Female",
+    "firstName": "Sanjana",
+    "lastName": "Instafarms",
+    "mobileNumber": "8019623143",
+    "whatsappNumber": "8019623143",
+    "email": "sanjana@instafarms.in",
+    "createdAt": "2025-05-17 12:08:36",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "7040c608-aade-4b86-8544-a572a76ca2c7",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "055664d9-2a02-4cb9-8a6e-e69730afa3a0",
+        "bankAccountNumber": null,
+        "bankName": null,
+        "bankAccountHolderName": "Neem Tree undefined",
+        "bankIfsc": null,
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Neem Tree",
+    "mobileNumber": "9949290000",
+    "whatsappNumber": "9949290000",
+    "email": "mago+neemtreeundefined215@gmail.com",
+    "createdAt": "2025-03-25 09:27:52",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "16106586-4a6b-4ca4-b330-83336d593e8f",
+    "gender": "Male",
+    "firstName": "CKR",
+    "lastName": "Kantha Rao",
+    "mobileNumber": "8328556080",
+    "whatsappNumber": "8328556080",
+    "email": "mago+ckrkantharao586@gmail.com",
+    "createdAt": "2025-03-01 21:51:43",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "433a290b-0416-48c9-ba4e-e87399565f90",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "553bcd6c-3bbf-43e5-9b2a-f7f66eea18bc",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "6f3e7af5-e87c-49e1-8013-95db1a578585",
+        "bankAccountNumber": "20152659674",
+        "bankName": "India Bank",
+        "bankAccountHolderName": "Aaradhya Shobha Ganesh",
+        "bankIfsc": "IDIB000B617",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Aaradhya",
+    "lastName": "Shobha Ganesh",
+    "mobileNumber": "9177774180",
+    "whatsappNumber": "9177774180",
+    "address": {
+      "area_name": "TSPA",
+      "city_name": "Hyderabad",
+      "address": "77VF+9MV, Surangal, Telangana 501504",
+      "state_name": "Telangana",
+      "latitude": "17.29367527525399",
+      "map_location": "https://maps.app.goo.gl/j931YnPcfta6mxpE7?g_st=ic",
+      "longitude": "78.2741040803928"
+    },
+    "email": "mago+aaradhyashobhaganesh638@gmail.com",
+    "createdAt": "2024-07-05 11:01:15",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "b35a8c79-5ac0-42e5-bef7-df1c870cf459",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "cf194c23-255f-450e-8537-c0646428c270",
+        "bankAccountNumber": "120029719893",
+        "bankName": "Canara Bank",
+        "bankAccountHolderName": "Sernity Upender Rayanolla",
+        "bankIfsc": "CNRB0013083",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Sernity",
+    "lastName": "Upender Rayanolla",
+    "mobileNumber": "9553002989",
+    "whatsappNumber": "9553002989",
+    "email": "mago+sernityupenderrayanolla670@gmail.com",
+    "createdAt": "2024-12-28 18:59:25",
+    "updatedAt": "2025-03-25 09:28:02",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "f239f940-7d31-402a-9350-f4db4b34d9d5",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "c8f1c1c4-c1fd-4a7a-a0c7-9a7f5fe911fd",
+        "bankAccountNumber": "50100606203758",
+        "bankName": "HDFC",
+        "bankAccountHolderName": "Casa Rocca Umang Desai",
+        "bankIfsc": "HDFC0004343",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Casa Rocca",
+    "lastName": "Umang Desai",
+    "mobileNumber": "7893108955",
+    "whatsappNumber": "7893108955",
+    "address": {
+      "area_name": "Medchal",
+      "city_name": "Hyderabad",
+      "address": "Jeedipally, Telangana 502336",
+      "state_name": "Telangana",
+      "latitude": "17.741155084368085",
+      "map_location": "https://maps.app.goo.gl/yBdaUqKWwafLv7Sx6?g_st=ic",
+      "longitude": "78.46133463132816"
+    },
+    "email": "mago+casaroccaumangdesai741@gmail.com",
+    "createdAt": "2024-07-05 11:01:15",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "93b6b198-9654-46cb-9c78-bcf3f5d608b1",
+    "gender": "Female",
+    "bankAccounts": [
+      {
+        "id": "2bfc0661-0463-435c-9e26-8c3455f63be1",
+        "bankAccountNumber": "777701992111",
+        "bankName": "ICICI Bank",
+        "bankAccountHolderName": "Lakshmi S",
+        "bankIfsc": "ICIC0001114",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Lakshmi",
+    "lastName": "S",
+    "mobileNumber": "9169992111",
+    "whatsappNumber": "9169992111",
+    "email": "mago+lakshmis124@gmail.com",
+    "createdAt": "2024-12-27 21:23:16",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9"
+  },
+  {
+    "id": "134214cc-52f0-419d-b425-6990dced3008",
+    "gender": "Female",
+    "bankAccounts": [
+      {
+        "id": "b6c5c73e-30d5-4d48-8d51-0fd65b7450a0",
+        "bankAccountNumber": "923020018640151",
+        "bankName": "Axis Bank",
+        "bankAccountHolderName": "Konda Swetha",
+        "bankIfsc": "UTIB0004363",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Konda",
+    "lastName": "Swetha",
+    "mobileNumber": "9966695333",
+    "whatsappNumber": "9966695333",
+    "address": {
+      "area_name": "TSPA",
+      "city_name": "Hyderabad",
+      "address": "Konda county, Peddamangalaram, Telangana 501504",
+      "state_name": "Telangana",
+      "latitude": "17.34948749400029",
+      "map_location": "https://maps.app.goo.gl/AN17fdw3v1FTNbb3A?g_st=ic",
+      "longitude": "78.24492784232856"
+    },
+    "email": "mago+kondaswetha933@gmail.com",
+    "createdAt": "2024-07-08 14:15:19",
+    "updatedAt": "2024-07-08 14:15:19",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "2f1255e1-0a0b-4c63-be6b-eaf85da80c54",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "a6b2caec-ef72-47ef-9b5a-d5b9b421ea7a",
+        "bankAccountNumber": "50100655571802",
+        "bankName": "HDFC",
+        "bankAccountHolderName": "Acasa Desai",
+        "bankIfsc": "HDFC0004343",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Acasa",
+    "lastName": "Desai",
+    "mobileNumber": "6149006780",
+    "whatsappNumber": "9849006780",
+    "address": {
+      "area_name": "Medchal",
+      "city_name": "Hyderabad",
+      "address": "Survey no. 101. Opp cheruvu, Bijlipur, mandal, Shivampet, Telangana 502273",
+      "state_name": "Telangana",
+      "latitude": "17.755718216499943",
+      "map_location": "https://maps.app.goo.gl/ex2nzud79h2Hqidp7?g_st=ic",
+      "longitude": "78.41397088040347"
+    },
+    "email": "mago+acasadesai643@gmail.com",
+    "createdAt": "2024-07-05 11:01:15",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "02cfdcd1-694e-43b5-b12a-a67acad1fa3b",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "dc3a4088-d3fa-4f20-a847-a9dcc191d649",
+        "bankAccountNumber": "151212010000452",
+        "bankName": "Union Bank",
+        "bankAccountHolderName": "Sthavya Owner Bharath",
+        "bankIfsc": "UBIN0815128",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Sthavya Owner",
+    "lastName": "Bharath",
+    "mobileNumber": "9603445500",
+    "whatsappNumber": "9603445500",
+    "address": {
+      "area_name": "Shamshabad",
+      "city_name": "Hyderabad",
+      "address": "46P4+QG, Mamidipalli, Telangana 509325",
+      "state_name": "Telangana",
+      "latitude": "17.136153681719183",
+      "map_location": "https://maps.app.goo.gl/R7exdAHgtMPgWuzZA?g_st=iwb",
+      "longitude": "78.20579449573218"
+    },
+    "email": "mago+sthavyaownerbharath539@gmail.com",
+    "createdAt": "2024-07-17 14:46:31",
+    "updatedAt": "2025-07-18 10:23:12",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "7e688c49-f92f-4f1a-b934-02151a0e1416",
+    "gender": "Male",
+    "bankAccounts": [
+      {
+        "id": "54a61400-5510-4e0d-8dde-f560d2181df5",
+        "bankAccountNumber": "50100263979622",
+        "bankName": "HDFC",
+        "bankAccountHolderName": "Aranya Kolasani",
+        "bankIfsc": "HDFC0007791",
+        "bankNickname": "Personal"
+      }
+    ],
+    "firstName": "Aranya",
+    "lastName": "Kolasani",
+    "mobileNumber": "9885556635",
+    "whatsappNumber": "9885556635",
+    "address": {
+      "area_name": "Ramoji Film City",
+      "city_name": "Hyderabad",
+      "address": "Peerlagudem road, Mazidpur, Telangana 501508",
+      "state_name": "Telangana",
+      "latitude": "17.280500163425856",
+      "map_location": "https://goo.gl/maps/JYrHbrEigjogWqFG6",
+      "longitude": "78.72948073806396"
+    },
+    "email": "mago+aranyakolasani79@gmail.com",
+    "createdAt": "2024-07-05 11:01:15",
+    "updatedAt": "2025-03-25 09:44:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "797baff3-b228-4756-969e-007c10698d7c",
+    "gender": "Male",
+    "firstName": "Test",
+    "lastName": "Test",
+    "mobileNumber": "1234567890",
+    "whatsappNumber": "1234567890",
+    "email": "test",
+    "createdAt": "2025-04-23 11:25:04",
+    "updatedAt": "2025-04-23 10:37:02",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "199de83e-666b-4f22-9f63-84a0567d2610",
+    "gender": "Male",
+    "firstName": "Lotus Serenity ",
+    "lastName": "Owner",
+    "mobileNumber": "9849023807",
+    "whatsappNumber": "9849023807",
+    "email": "mago+lotusserenityowner956@gmail.com",
+    "createdAt": "2025-06-02 12:22:12",
+    "updatedAt": "2025-06-03 09:57:46",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "d4bff168-26e2-405c-a47f-ce697318200a",
+    "gender": "Female",
+    "firstName": "Tamarind Tree Owner",
+    "lastName": "Vydehi",
+    "mobileNumber": "9100056783",
+    "whatsappNumber": "9100056783",
+    "email": "mago+tamarindtreeownervydehi172@gmail.com",
+    "createdAt": "2025-06-03 14:27:55",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "3d51e959-8eeb-4b9e-94bc-f2d993505ed3",
+    "gender": "Male",
+    "firstName": "Ananda Farms ",
+    "lastName": "Owner",
+    "mobileNumber": "6301086336",
+    "whatsappNumber": "6301086336",
+    "email": "mago+anandafarmsowner541@gmail.com",
+    "createdAt": "2025-05-02 13:15:42",
+    "updatedAt": "2025-05-07 20:39:17",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "b5f4a297-fe06-4214-8a1e-5286d4c19661",
+    "gender": "Male",
+    "firstName": "Bharath",
+    "lastName": "Supervisor",
+    "mobileNumber": "766080929",
+    "whatsappNumber": "766080929",
+    "email": "mago+bharathsupervisor82@gmail.com",
+    "createdAt": "2025-03-01 21:51:43",
+    "adminCreatedBy": "433a290b-0416-48c9-ba4e-e87399565f90",
+    "adminUpdatedBy": "433a290b-0416-48c9-ba4e-e87399565f90"
+  },
+  {
+    "id": "6f665460-51c4-4709-97d1-7384ccc9f34c",
+    "gender": "Male",
+    "firstName": "Pranay Serene Supervisor",
+    "lastName": "Kiran",
+    "mobileNumber": "9381565564",
+    "whatsappNumber": "9381565564",
+    "email": "mago+pranayserenesupervisorkiran127@gmail.com",
+    "createdAt": "2025-07-02 18:30:45",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "b76991e6-5513-4996-97f8-f83822a27d5a",
+    "gender": "Male",
+    "firstName": "Pranay",
+    "lastName": "Manager",
+    "mobileNumber": "8977719631",
+    "whatsappNumber": "8977719631",
+    "email": "mago+pranaymanager820@gmail.com",
+    "createdAt": "2025-06-19 11:34:08",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "108db03f-c960-477c-a06c-fa6b43bbd7e0",
+    "gender": "Male",
+    "firstName": "Raman",
+    "lastName": "Bhasker",
+    "mobileNumber": "5188664020",
+    "whatsappNumber": "9988664020",
+    "address": {
+      "area_name": "Kharar",
+      "city_name": "Mohali",
+      "address": "",
+      "state_name": "Punjab",
+      "latitude": "",
+      "map_location": "",
+      "longitude": ""
+    },
+    "email": "raman@instafarms.in",
+    "createdAt": "2024-06-08 09:37:24",
+    "updatedAt": "2024-06-08 09:37:24",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "2e51d36e-d146-4296-a00f-209e2044e49d",
+    "gender": "Male",
+    "firstName": "Farm Air Native 5 BR ",
+    "lastName": "Shankar",
+    "mobileNumber": "9848315503",
+    "whatsappNumber": "9848315503",
+    "email": "mago+farmairnative5brshankar918@gmail.com",
+    "createdAt": "2025-04-22 11:09:34",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "ef6415f0-ad0f-49ae-b63f-f388b2a124ed",
+    "gender": "Male",
+    "firstName": "Siddiqui's Cozy Cottage",
+    "lastName": "Narsimha Supervisor",
+    "mobileNumber": "8790958994",
+    "whatsappNumber": "8790958994",
+    "email": "mago+siddiqui'scozycottagenarsimhasupervisor617@gmail.com",
+    "createdAt": "2025-07-18 10:25:18",
+    "updatedAt": "2025-07-18 02:21:48",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "59e67e30-0156-45a1-97f3-c9cbbbac1add",
+    "gender": "Male",
+    "firstName": "Sri Sai Luxury Retreat",
+    "lastName": "Rohit Reddy",
+    "mobileNumber": "7566688880",
+    "whatsappNumber": "9666688880",
+    "email": "mago+srisailuxuryretreatrohitreddy713@gmail.com",
+    "createdAt": "2025-05-15 10:58:51",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "d44a8677-a2c4-4d9d-a4fa-fdad2534c820",
+    "gender": "Male",
+    "firstName": "Farmstay Fusion ",
+    "lastName": "Manager",
+    "mobileNumber": "7671944405",
+    "whatsappNumber": "7671944405",
+    "email": "mago+farmstayfusionmanager677@gmail.com",
+    "createdAt": "2025-04-22 15:11:50",
+    "updatedAt": "2025-04-22 14:55:50",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "a92d4b9c-6e9b-4ac6-8bd9-e8a793032546",
+    "gender": "Male",
+    "firstName": "Ananda CT",
+    "lastName": "Srinu",
+    "mobileNumber": "9948630954",
+    "whatsappNumber": "9948630954",
+    "email": "mago+anandactsrinu513@gmail.com",
+    "createdAt": "2025-05-02 13:18:24",
+    "updatedAt": "2025-05-07 20:39:17",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "7e661506-c5ea-4b51-b96b-6fa5cb354103",
+    "gender": "Male",
+    "firstName": "Farm Air Native 6 BR Man",
+    "lastName": "Satya Narayana Rao",
+    "mobileNumber": "9963110429",
+    "whatsappNumber": "9963110429",
+    "email": "mago+farmairnative6brmansatyanarayanarao423@gmail.com",
+    "createdAt": "2025-04-14 12:56:25",
+    "updatedAt": "2025-04-14 10:56:19",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "0f69bf11-0a3b-42fa-960a-fd434293f669",
+    "gender": "Male",
+    "firstName": "Tamarind Tree Manager",
+    "lastName": "Vydehi",
+    "mobileNumber": "1000056783",
+    "whatsappNumber": "9100056783",
+    "email": "mago+tamarindtreemanagervydehi967@gmail.com",
+    "createdAt": "2025-06-03 11:17:37",
+    "updatedAt": "2025-06-03 13:08:35",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "9e8cd6ff-f53c-47bf-a367-9fd402598aba",
+    "gender": "Male",
+    "firstName": "Cherry Oaks Manager",
+    "lastName": "Manish",
+    "mobileNumber": "8688453481",
+    "whatsappNumber": "8688453481",
+    "email": "mago+cherryoaksmanagermanish924@gmail.com",
+    "createdAt": "2025-06-02 15:21:42",
+    "updatedAt": "2025-06-03 09:57:46",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "8bcca430-32ed-4bd9-b252-59b69211485f",
+    "gender": "Male",
+    "firstName": "Syed",
+    "lastName": "M",
+    "mobileNumber": "8977719633",
+    "whatsappNumber": "8977719633",
+    "email": "mago+syedm971@gmail.com",
+    "createdAt": "2024-07-08 15:41:57",
+    "updatedAt": "2025-07-18 10:23:12",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "99f90f42-2b5f-412e-a9fa-f7f1de64851f",
+    "gender": "Male",
+    "firstName": "Yesh",
+    "lastName": "Manager",
+    "mobileNumber": "8019127676",
+    "whatsappNumber": "8019127676",
+    "email": "yeswanth@indiabuys.store",
+    "createdAt": "2025-05-17 14:24:54",
+    "adminCreatedBy": "ddda59da-c12f-467c-9e2f-9ae3a03bee1c",
+    "adminUpdatedBy": "ddda59da-c12f-467c-9e2f-9ae3a03bee1c"
+  },
+  {
+    "id": "feb3ae1f-56b5-45a8-8ba3-f328ca2fb407",
+    "gender": "Male",
+    "firstName": "Eden Wooods CT",
+    "lastName": "Satya",
+    "mobileNumber": "7032353211",
+    "whatsappNumber": "7032353211",
+    "email": "mago+edenwooodsctsatya901@gmail.com",
+    "createdAt": "2025-07-04 17:46:11",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "acaa6dcb-0ed6-4757-8dcc-303ff88fab57",
+    "gender": "Male",
+    "firstName": "Evika Retreat Supervisor",
+    "lastName": "Subramanyam",
+    "mobileNumber": "9849584251",
+    "whatsappNumber": "9849584251",
+    "email": "mago+evikaretreatsupervisorsubramanyam408@gmail.com",
+    "createdAt": "2025-06-17 17:19:36",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "af736ee2-cf9c-4a8d-9939-33272c8544d9",
+    "gender": "Female",
+    "firstName": "Sanjana",
+    "lastName": "Instafarms",
+    "mobileNumber": "8719623143",
+    "whatsappNumber": "8019623143",
+    "email": "mago+sanjanainstafarms566@gmail.com",
+    "createdAt": "2025-05-17 12:07:48",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "7d3b20a8-189d-48a1-8a2e-4cfb3ccc5d23",
+    "gender": "Male",
+    "firstName": "Sudharshan",
+    "lastName": "Reddy",
+    "mobileNumber": "9849455874",
+    "whatsappNumber": "9849455874",
+    "email": "mago+sudharshanreddy822@gmail.com",
+    "createdAt": "2024-07-08 15:41:57",
+    "updatedAt": "2025-05-17 12:21:29",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "a7eeeb3c-476a-4afb-b322-171a45682021",
+    "gender": "Male",
+    "firstName": "Sthavya Manager",
+    "lastName": "Bharath",
+    "mobileNumber": "0003445500",
+    "whatsappNumber": "9603445500",
+    "email": "mago+sthavyamanagerbharath843@gmail.com",
+    "createdAt": "2025-07-18 17:50:09",
+    "updatedAt": "2025-07-18 10:23:12",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "7f8a1860-e7f5-4e78-9c00-b34dcc9518c4",
+    "gender": "Male",
+    "firstName": "Devisetty",
+    "lastName": "Yeswanth",
+    "mobileNumber": "3166793915",
+    "whatsappNumber": "9666793915",
+    "email": "mago+devisettyyeswanth457@gmail.com",
+    "createdAt": "2025-02-07 01:19:57",
+    "adminCreatedBy": "ddda59da-c12f-467c-9e2f-9ae3a03bee1c",
+    "adminUpdatedBy": "ddda59da-c12f-467c-9e2f-9ae3a03bee1c"
+  },
+  {
+    "id": "fd37e9c4-5ca2-4ab7-93a7-b3e4fc47f583",
+    "gender": "Male",
+    "firstName": "Raman",
+    "lastName": "Basker",
+    "mobileNumber": "9988664022",
+    "whatsappNumber": "",
+    "address": {
+      "area": "Kharar",
+      "address": "Deep Nagare, randhawa road",
+      "city": "Mohali",
+      "latitude": "Asdasd2312312123",
+      "map_location": "",
+      "state": "Punjab",
+      "longitude": "Asdasdasas"
+    },
+    "email": "mago+ramanbasker696@gmail.com",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "d1790b58-8d46-44c4-a405-8909e1c2d77d",
+    "gender": "Female",
+    "firstName": "Bindu",
+    "lastName": "Instafarms",
+    "mobileNumber": "2419127474",
+    "whatsappNumber": "8019127474",
+    "email": "mago+binduinstafarms273@gmail.com",
+    "createdAt": "2025-06-04 12:02:57",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "3f7ec49a-9182-4ca7-99fb-8145e0d1d53c",
+    "gender": "Female",
+    "firstName": "Sai",
+    "lastName": "Sai Sindhu",
+    "mobileNumber": "1306373737",
+    "whatsappNumber": "7306373737",
+    "email": "mago+saisaisindhu479@gmail.com",
+    "createdAt": "2025-03-27 18:10:08",
+    "updatedAt": "2025-03-27 17:52:43",
+    "adminCreatedBy": "433a290b-0416-48c9-ba4e-e87399565f90",
+    "adminUpdatedBy": "433a290b-0416-48c9-ba4e-e87399565f90"
+  },
+  {
+    "id": "0a846edf-3780-4339-81e8-4c428749a19b",
+    "gender": "Male",
+    "firstName": "Agastya Farms",
+    "lastName": "Supervisor",
+    "mobileNumber": "4290678444",
+    "whatsappNumber": "8790678444",
+    "email": "mago+agastyafarmssupervisor199@gmail.com",
+    "createdAt": "2025-05-12 18:51:45",
+    "updatedAt": "2025-05-12 18:25:10",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "9f37a9ff-c3e2-4fb8-85dd-7f60481b97f9",
+    "gender": "Male",
+    "firstName": "GVL CT",
+    "lastName": "Anji",
+    "mobileNumber": "9346712438",
+    "whatsappNumber": "9346712438",
+    "email": "mago+gvlctanji770@gmail.com",
+    "createdAt": "2024-07-10 13:36:16",
+    "updatedAt": "2025-03-25 09:27:50",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "250f3812-d8bc-42ce-822c-9dda8b2b10fc",
+    "gender": "Male",
+    "firstName": "Syna Pearl CT",
+    "lastName": "Chandu",
+    "mobileNumber": "6281695050",
+    "whatsappNumber": "6281695050",
+    "email": "mago+synapearlctchandu444@gmail.com",
+    "createdAt": "2024-08-12 15:19:34",
+    "updatedAt": "2025-03-25 09:27:50",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "90ed5710-5eb5-4073-9f67-da01d9091484",
+    "gender": "Male",
+    "firstName": "Sthavya CT",
+    "lastName": "Anil",
+    "mobileNumber": "6305199430",
+    "whatsappNumber": "6305199430",
+    "email": "mago+sthavyactanil394@gmail.com",
+    "createdAt": "2024-07-17 14:46:31",
+    "updatedAt": "2025-06-17 21:25:55",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "4722b9b8-3c79-49a1-acbe-bbb2c28918b0",
+    "gender": "Male",
+    "firstName": "Crest CT",
+    "lastName": "Danraj",
+    "mobileNumber": "9623180376",
+    "whatsappNumber": "9623180376",
+    "email": "mago+crestctdanraj295@gmail.com",
+    "createdAt": "2025-03-01 21:51:43",
+    "updatedAt": "2025-03-25 09:27:50",
+    "adminCreatedBy": "433a290b-0416-48c9-ba4e-e87399565f90",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "2ba22c44-9f7a-46ac-9f39-8e94e5f19877",
+    "gender": "Male",
+    "firstName": "Lotus Serenity 2BR  Pool ",
+    "lastName": "Shitish Care Taker",
+    "mobileNumber": "9002863696",
+    "whatsappNumber": "9002863696",
+    "email": "mago+lotusserenity2brpoolshitishcaretaker687@gmail.com",
+    "createdAt": "2025-06-02 12:24:42",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "cda74a8e-0e35-4712-963e-da4ff41f59b1",
+    "gender": "Female",
+    "firstName": "Manga",
+    "lastName": "Beatbox Caretaker",
+    "mobileNumber": "8121558261",
+    "whatsappNumber": "8121558261",
+    "email": "m.ago.stays@gmail.com",
+    "createdAt": "2025-02-28 15:57:05",
+    "updatedAt": "2025-02-28 15:57:05",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "6be06ab9-386f-4194-a5f1-1a3eb3ecc406",
+    "gender": "Male",
+    "firstName": "Sernity CT",
+    "lastName": "Bramanand",
+    "mobileNumber": "9032512652",
+    "whatsappNumber": "9032512652",
+    "email": "mago+sernityctbramanand982@gmail.com",
+    "createdAt": "2024-12-28 18:59:25",
+    "updatedAt": "2025-03-25 09:27:50",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "9540e6ce-7f7e-4527-9df5-61cb5a20cd1f",
+    "gender": "Male",
+    "firstName": "Agastya CT",
+    "lastName": "Ramesh Thota",
+    "mobileNumber": "9553804700",
+    "whatsappNumber": "9553804700",
+    "email": "mago+agastyactrameshthota747@gmail.com",
+    "createdAt": "2025-05-12 19:00:43",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "83b8b359-3be3-473d-b5d5-e8f9420c15fa",
+    "gender": "Male",
+    "firstName": "GS",
+    "lastName": "Owner",
+    "mobileNumber": "701352256",
+    "whatsappNumber": "701352256",
+    "email": "mago+gsowner678@gmail.com",
+    "createdAt": "2025-02-28 15:57:05",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "592b5b06-f209-45cd-80c5-706958dc9d79",
+    "gender": "Female",
+    "firstName": "Suchin Tranquil CT",
+    "lastName": "Joyanta",
+    "mobileNumber": "789349417",
+    "whatsappNumber": "789349417",
+    "email": "mago+suchintranquilctjoyanta130@gmail.com",
+    "createdAt": "2025-06-25 12:54:28",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "7a11142e-bda2-4155-9629-e49ccb01b216",
+    "gender": "Female",
+    "firstName": "Petal of udaipur CT",
+    "lastName": "Anjani",
+    "mobileNumber": "9010360162",
+    "whatsappNumber": "9010360162",
+    "email": "mago+petalofudaipurctanjani723@gmail.com",
+    "createdAt": "2025-04-01 21:25:55",
+    "updatedAt": "2025-04-01 20:50:56",
+    "adminCreatedBy": "433a290b-0416-48c9-ba4e-e87399565f90",
+    "adminUpdatedBy": "433a290b-0416-48c9-ba4e-e87399565f90"
+  },
+  {
+    "id": "67a303e6-86f7-454c-bc9e-a10b883f8092",
+    "gender": "Male",
+    "firstName": "Neem Tree CT",
+    "lastName": "Srikanth",
+    "mobileNumber": "7287878979",
+    "whatsappNumber": "7287878979",
+    "email": "mago+neemtreectsrikanth689@gmail.com",
+    "createdAt": "2024-07-09 13:00:13",
+    "updatedAt": "2025-03-25 09:27:50",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "f56a9d74-981e-4100-ad74-69df4faaf121",
+    "gender": "Male",
+    "firstName": "Ram",
+    "lastName": "KUmar",
+    "mobileNumber": "8588664022",
+    "whatsappNumber": "9988664022",
+    "address": {
+      "area_name": "Kharar",
+      "city_name": "Mohali",
+      "address": "Deep Nagare, randhawa road",
+      "state_name": "Punjab",
+      "latitude": "asasasdd.123132",
+      "map_location": "",
+      "longitude": ""
+    },
+    "email": "3089bh@gmail.com",
+    "updatedAt": "2024-06-07 08:40:28",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "95be2b4b-e838-4b0f-bdc6-ac5a35b2771b",
+    "gender": "Male",
+    "firstName": "Manduva CT",
+    "lastName": "Chandu",
+    "mobileNumber": "7569179032",
+    "whatsappNumber": "7569179032",
+    "email": "mago+manduvactchandu3@gmail.com",
+    "createdAt": "2025-03-01 21:51:43",
+    "updatedAt": "2025-07-02 10:25:44",
+    "adminCreatedBy": "433a290b-0416-48c9-ba4e-e87399565f90",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "dee91147-daad-4301-aef9-838852e85953",
+    "gender": "Male",
+    "firstName": "Tribe CT",
+    "lastName": "Suribabu",
+    "mobileNumber": "7730892722",
+    "whatsappNumber": "7730892722",
+    "email": "mago+tribectsuribabu806@gmail.com",
+    "createdAt": "2025-06-25 13:42:09",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "fd6469ee-3020-4d0b-88ae-2ec5f855e883",
+    "gender": "Male",
+    "firstName": "BeatBox CT",
+    "lastName": "Hemanth",
+    "mobileNumber": "9014652268",
+    "whatsappNumber": "9014652268",
+    "email": "mago+beatboxcthemanth314@gmail.com",
+    "createdAt": "2024-12-27 22:23:44",
+    "updatedAt": "2025-03-25 09:27:45",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "bb169d2d-c3a9-4450-98a3-6515594f9a05",
+    "gender": "Male",
+    "firstName": "Essence CT",
+    "lastName": "Sharwan Singh",
+    "mobileNumber": "7426951873",
+    "whatsappNumber": "7426951873",
+    "email": "mago+essencectsharwansingh96@gmail.com",
+    "createdAt": "2025-03-01 21:51:43",
+    "updatedAt": "2025-03-25 09:27:51",
+    "adminCreatedBy": "433a290b-0416-48c9-ba4e-e87399565f90",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "69c761d5-dee6-45c1-96b6-d11c81a6f208",
+    "gender": "Male",
+    "firstName": "Siddiqui's CT",
+    "lastName": "Maula",
+    "mobileNumber": "9177544613",
+    "whatsappNumber": "9177544613",
+    "email": "mago+siddiqui'sctmaula486@gmail.com",
+    "createdAt": "2025-07-18 10:27:54",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "d3639a3f-fe50-48d9-b984-a557df6f7f17",
+    "gender": "Male",
+    "firstName": "Satwa CT",
+    "lastName": "Anjee",
+    "mobileNumber": "8106641263",
+    "whatsappNumber": "8106641263",
+    "email": "mago+satwactanjee347@gmail.com",
+    "createdAt": "2024-09-09 13:43:14",
+    "updatedAt": "2025-03-25 09:27:50",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "d6488d98-7cd5-467b-89b8-deee254b03cc",
+    "gender": "Male",
+    "firstName": "Arka",
+    "lastName": "Akhil",
+    "mobileNumber": "8247261137",
+    "whatsappNumber": "8247261137",
+    "email": "mago+arkaakhil907@gmail.com",
+    "createdAt": "2024-12-28 23:05:52",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9"
+  },
+  {
+    "id": "84c7411b-a36b-4d8b-993d-e6d76dc3d5ee",
+    "gender": "Male",
+    "firstName": "Spyros CT",
+    "lastName": "Vishu",
+    "mobileNumber": "9618905306",
+    "whatsappNumber": "9618905306",
+    "email": "mago+spyrosctvishu302@gmail.com",
+    "createdAt": "2025-03-25 09:28:42",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "66232acd-0161-458d-a686-11b0bf9e0b38",
+    "gender": "Male",
+    "firstName": "Rooted Haven CT",
+    "lastName": "Medisetti Siva",
+    "mobileNumber": "7331180997",
+    "whatsappNumber": "7331180997",
+    "email": "mago+rootedhavenctmedisettisiva948@gmail.com",
+    "createdAt": "2025-05-13 19:12:28",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "c9cf05eb-bf5d-4268-9140-f4fd708f1a29",
+    "gender": "Male",
+    "firstName": "Syna Amado CT",
+    "lastName": "Ravi kumar",
+    "mobileNumber": "7013312369",
+    "whatsappNumber": "7013312369",
+    "email": "mago+synaamadoctravikumar892@gmail.com",
+    "createdAt": "2024-07-08 15:41:57",
+    "updatedAt": "2025-03-25 09:27:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "76439be8-a0aa-4722-b28b-3e8d4a7cc730",
+    "gender": "Male",
+    "firstName": "Vanaam CT",
+    "lastName": "Mahendra",
+    "mobileNumber": "9100758592",
+    "whatsappNumber": "9100758592",
+    "email": "mago+vanaamctmahendra230@gmail.com",
+    "createdAt": "2024-12-27 21:23:16",
+    "updatedAt": "2025-03-25 09:27:51",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "b44b02f9-59d3-4760-8074-fb768e722cf7",
+    "gender": "Male",
+    "firstName": "SA Farms Caretaker",
+    "lastName": "Shekar",
+    "mobileNumber": "9701832866",
+    "whatsappNumber": "9701832866",
+    "email": "mago+safarmscaretakershekar969@gmail.com",
+    "createdAt": "2025-04-03 20:44:25",
+    "updatedAt": "2025-04-03 20:26:48",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "b1a56a23-7d8d-4b2e-8d52-e2d55d163bc8",
+    "gender": "Male",
+    "firstName": "Yesh",
+    "lastName": "Caretaker",
+    "mobileNumber": "9502415073",
+    "whatsappNumber": "9502415073",
+    "email": "y4yeswanth@gmail.com",
+    "createdAt": "2025-05-17 15:29:40",
+    "adminCreatedBy": "ddda59da-c12f-467c-9e2f-9ae3a03bee1c",
+    "adminUpdatedBy": "ddda59da-c12f-467c-9e2f-9ae3a03bee1c"
+  },
+  {
+    "id": "d4b1aca6-5191-41bd-b18b-332f6bfcd3e0",
+    "gender": "Female",
+    "firstName": "Akshobya CT",
+    "lastName": "Chittamma",
+    "mobileNumber": "8897259804",
+    "whatsappNumber": "8897259804",
+    "email": "mago+akshobyactchittamma814@gmail.com",
+    "createdAt": "2024-12-27 22:23:44",
+    "updatedAt": "2025-03-25 09:27:51",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "61e3693c-0334-4d6c-a177-96dd4c379be0",
+    "gender": "Male",
+    "firstName": "Aaradhya CT",
+    "lastName": "Srinu M",
+    "mobileNumber": "9441071484",
+    "whatsappNumber": "9441071484",
+    "email": "mago+aaradhyactsrinum764@gmail.com",
+    "createdAt": "2024-07-09 12:20:08",
+    "updatedAt": "2025-03-25 09:27:50",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "f22050c7-f31a-483c-b20d-04dd497eb52c",
+    "gender": "Male",
+    "firstName": "Aarish CT",
+    "lastName": "Naveen",
+    "mobileNumber": "2249000369",
+    "whatsappNumber": "9849000369",
+    "email": "mago+aarishctnaveen937@gmail.com",
+    "createdAt": "2025-03-25 09:27:04",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "e3f7361e-43ca-4f22-a8f7-5a6ea44f670c",
+    "gender": "Male",
+    "firstName": "Manohar",
+    "lastName": "Caretaker",
+    "mobileNumber": "9059023364",
+    "whatsappNumber": "9059023364",
+    "email": "mago+manoharcaretaker560@gmail.com",
+    "createdAt": "2024-07-11 16:39:14",
+    "updatedAt": "2025-02-07 17:16:41",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9"
+  },
+  {
+    "id": "f2e6f6db-ff30-48d5-a6b5-86cdb802adbf",
+    "gender": "Male",
+    "firstName": "Arka CT",
+    "lastName": "Govind Swamy",
+    "mobileNumber": "9000914604",
+    "whatsappNumber": "9000914604",
+    "email": "mago+arkactgovindswamy605@gmail.com",
+    "createdAt": "2025-03-25 09:27:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "b9811251-6a79-4528-b5c5-be294365e05d",
+    "gender": "Male",
+    "firstName": "Urvi CT",
+    "lastName": "Siva",
+    "mobileNumber": "9182120163",
+    "whatsappNumber": "9182120163",
+    "email": "mago+urvictsiva726@gmail.com",
+    "createdAt": "2024-07-08 15:41:57",
+    "updatedAt": "2025-03-25 09:27:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "ac7c944e-2acd-4cff-9936-2ffffd74b7ee",
+    "gender": "Male",
+    "firstName": "Eden Wooods CT",
+    "lastName": "Satya",
+    "mobileNumber": "8532353211",
+    "whatsappNumber": "7032353211",
+    "email": "mago+edenwooodsctsatya693@gmail.com",
+    "createdAt": "2025-07-05 17:01:47",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "65227a4d-947c-431c-badc-014f60005769",
+    "gender": "Male",
+    "firstName": "Ashok",
+    "lastName": "Caretaker",
+    "mobileNumber": "6300573931",
+    "whatsappNumber": "6300573931",
+    "email": "mago+ashokcaretaker374@gmail.com",
+    "createdAt": "2024-07-10 15:11:33",
+    "updatedAt": "2025-02-07 17:16:41",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9"
+  },
+  {
+    "id": "2feee82d-75ed-439e-8b2f-1e5ff2724da2",
+    "gender": "Male",
+    "firstName": "Aura Supervisor",
+    "lastName": "Stayam",
+    "mobileNumber": "8639750269",
+    "whatsappNumber": "8639750269",
+    "email": "mago+aurasupervisorstayam660@gmail.com",
+    "createdAt": "2024-09-09 14:32:44",
+    "updatedAt": "2025-03-25 09:27:50",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "9e50a90b-bd3b-4cce-b550-cfc1fe37357b",
+    "gender": "Male",
+    "firstName": "Somaa CT",
+    "lastName": "Yadagiri",
+    "mobileNumber": "6300069317",
+    "whatsappNumber": "6300069317",
+    "email": "mago+somaactyadagiri816@gmail.com",
+    "createdAt": "2025-04-26 18:21:08",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "d93e9b20-0c65-4e7b-9681-a8a219ae3bc3",
+    "gender": "Male",
+    "firstName": "Tranquil CT",
+    "lastName": "Jitendra",
+    "mobileNumber": "7782831324",
+    "whatsappNumber": "7782831324",
+    "email": "mago+tranquilctjitendra986@gmail.com",
+    "createdAt": "2024-07-11 14:31:27",
+    "updatedAt": "2025-03-25 09:27:48",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "e17221f6-df7d-4e4e-85aa-5d5b07b7e56f",
+    "gender": "Male",
+    "firstName": "Upendra",
+    "lastName": "Aarish",
+    "mobileNumber": "9346324854",
+    "whatsappNumber": "9346324854",
+    "email": "mago+upendraaarish890@gmail.com",
+    "createdAt": "2024-12-27 22:23:44",
+    "updatedAt": "2024-12-27 22:23:44",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9"
+  },
+  {
+    "id": "86d6439e-cd93-402a-9d10-59c84ad14b62",
+    "gender": "Male",
+    "firstName": "Aashi CT",
+    "lastName": "Ravi",
+    "mobileNumber": "9666599345",
+    "whatsappNumber": "9666599345",
+    "email": "mago+aashictravi166@gmail.com",
+    "createdAt": "2024-07-08 20:03:25",
+    "updatedAt": "2025-03-25 09:27:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "b514c97a-d9a3-4151-b484-6a77319a80c2",
+    "gender": "Male",
+    "firstName": "Evika Retreat CT ",
+    "lastName": "Subramanyam",
+    "mobileNumber": "3049584251",
+    "whatsappNumber": "9849584251",
+    "email": "mago+evikaretreatctsubramanyam672@gmail.com",
+    "createdAt": "2025-06-18 16:58:53",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "dec56a21-5dfd-4ca5-9322-362089edba4b",
+    "gender": "Male",
+    "firstName": "Cherry Oaks CT",
+    "lastName": "Manish",
+    "mobileNumber": "5488453481",
+    "whatsappNumber": "8688453481",
+    "email": "mago+cherryoaksctmanish130@gmail.com",
+    "createdAt": "2025-06-03 12:18:15",
+    "updatedAt": "2025-06-20 09:42:30",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "158a639f-5b1c-455d-bc38-3447d2040cf1",
+    "gender": "Male",
+    "firstName": "Siddiqui's CT",
+    "lastName": "Maula",
+    "mobileNumber": "6477544613",
+    "whatsappNumber": "9177544613",
+    "email": "mago+siddiqui'sctmaula888@gmail.com",
+    "createdAt": "2025-07-18 10:27:54",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "54d34719-9372-4d54-89ce-80ce7d8759b2",
+    "gender": "Male",
+    "firstName": "Acasa CT",
+    "lastName": "Riyaz",
+    "mobileNumber": "6300265114",
+    "whatsappNumber": "6300265114",
+    "email": "mago+acasactriyaz624@gmail.com",
+    "createdAt": "2024-07-10 12:56:47",
+    "updatedAt": "2025-03-25 09:28:43",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "44106d64-b629-431d-8672-fa5e6de50c13",
+    "gender": "Male",
+    "firstName": "Komaraiah",
+    "lastName": "Atman caretaker",
+    "mobileNumber": "955368433",
+    "whatsappNumber": "955368433",
+    "email": "mago+komaraiahatmancaretaker225@gmail.com",
+    "createdAt": "2025-03-01 11:56:56",
+    "updatedAt": "2025-03-01 11:56:56",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "3245d2e2-b1b4-4c4e-9996-ba744c279feb",
+    "gender": "Male",
+    "firstName": "Atman CT",
+    "lastName": "Komariya",
+    "mobileNumber": "9553684337",
+    "whatsappNumber": "9553684337",
+    "email": "mago+atmanctkomariya568@gmail.com",
+    "createdAt": "2025-03-25 09:27:46",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "322c5b80-2072-4c3e-80a4-6167765c539d",
+    "gender": "Male",
+    "firstName": "Golden Serene Supervisor",
+    "lastName": "Ravi",
+    "mobileNumber": "9000333133",
+    "whatsappNumber": "9000333133",
+    "email": "mago+goldenserenesupervisorravi794@gmail.com",
+    "createdAt": "2024-07-08 15:41:57",
+    "updatedAt": "2025-03-25 09:27:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "7a24c5e6-7ceb-46e3-971b-72431217a627",
+    "gender": "Male",
+    "firstName": "Rythm CT",
+    "lastName": "Raju",
+    "mobileNumber": "8555065134",
+    "whatsappNumber": "8555065134",
+    "email": "mago+rythmctraju275@gmail.com",
+    "createdAt": "2025-05-13 17:00:22",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "5c5e4f06-a20f-4c52-864c-818bee226539",
+    "gender": "Male",
+    "firstName": "Ranch",
+    "lastName": "CT",
+    "mobileNumber": "6303660854",
+    "whatsappNumber": "6303660854",
+    "email": "mago+ranchct85@gmail.com",
+    "createdAt": "2025-03-25 09:27:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "e8f9b95a-7152-4899-8588-0ab8820c6434",
+    "gender": "Female",
+    "firstName": "Dhanunjay",
+    "lastName": "Caretaker",
+    "mobileNumber": "9798606834",
+    "whatsappNumber": "9798606834",
+    "email": "mago+dhanunjaycaretaker391@gmail.com",
+    "createdAt": "2024-07-08 15:41:57",
+    "updatedAt": "2025-02-07 15:26:36",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9"
+  },
+  {
+    "id": "48787288-7f47-4c5a-8aa6-e875f31908b0",
+    "gender": "Female",
+    "firstName": "Sukriti CT",
+    "lastName": "Pramila",
+    "mobileNumber": "6303121018",
+    "whatsappNumber": "6303121018",
+    "email": "mago+sukritictpramila597@gmail.com",
+    "createdAt": "2024-12-25 18:36:56",
+    "updatedAt": "2025-03-25 09:27:45",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "ee117b12-54e1-4d85-bdfe-9b11690ba379",
+    "gender": "Male",
+    "firstName": "Sri Sai Luxury Retreat CT",
+    "lastName": "Rohit Reddy",
+    "mobileNumber": "7266688880",
+    "whatsappNumber": "9666688880",
+    "email": "mago+srisailuxuryretreatctrohitreddy74@gmail.com",
+    "createdAt": "2025-05-15 11:01:29",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "5d4a3372-6a41-40fa-881a-b5f1b319945d",
+    "gender": "Male",
+    "firstName": "Aranya CT",
+    "lastName": "Sattibabu",
+    "mobileNumber": "9494682755",
+    "whatsappNumber": "9494682755",
+    "email": "mago+aranyactsattibabu420@gmail.com",
+    "createdAt": "2024-07-09 14:45:05",
+    "updatedAt": "2025-03-25 09:27:50",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "404b0c49-5162-4fe5-9570-0a1ba2eb3c48",
+    "gender": "Male",
+    "firstName": "CKR CT",
+    "lastName": "Suresh",
+    "mobileNumber": "8074177519",
+    "whatsappNumber": "8074177519",
+    "email": "mago+ckrctsuresh865@gmail.com",
+    "createdAt": "2025-03-25 09:27:50",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "2e6ff0dc-22bb-4513-8f95-b36003f7f413",
+    "gender": "Male",
+    "firstName": "Farm Air Native 5 BR ",
+    "lastName": "Shankar",
+    "mobileNumber": "7048315503",
+    "whatsappNumber": "9848315503",
+    "email": "mago+farmairnative5brshankar725@gmail.com",
+    "createdAt": "2025-04-22 10:57:42",
+    "updatedAt": "2025-04-22 14:55:50",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "d2edfafe-6ec9-4992-a5f8-f69c6512f7b6",
+    "gender": "Male",
+    "firstName": "Vihari CT",
+    "lastName": "Brahma",
+    "mobileNumber": "8074361136",
+    "whatsappNumber": "8074361136",
+    "email": "mago+viharictbrahma323@gmail.com",
+    "createdAt": "2024-12-27 21:23:16",
+    "updatedAt": "2025-03-25 09:27:50",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "1f1fbb73-aba4-425f-9341-9053f1917f23",
+    "gender": "Male",
+    "firstName": "Sunny Cliff CT",
+    "lastName": "Deepak",
+    "mobileNumber": "7364844094",
+    "whatsappNumber": "7364844094",
+    "email": "mago+sunnycliffctdeepak216@gmail.com",
+    "createdAt": "2024-07-08 15:41:57",
+    "updatedAt": "2025-03-25 09:27:45",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "db12dd0b-4b4b-4e2a-a82c-7c1789ffba88",
+    "gender": "Male",
+    "firstName": "Prego CT",
+    "lastName": "Mahender",
+    "mobileNumber": "8008183569",
+    "whatsappNumber": "8008183569",
+    "email": "mago+pregoctmahender925@gmail.com",
+    "createdAt": "2024-07-13 15:28:20",
+    "updatedAt": "2025-03-25 09:27:46",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "8fddd532-65f7-4936-aa81-8e257926ed81",
+    "gender": "Male",
+    "firstName": "Vishnu",
+    "lastName": "Spyros Caretaker",
+    "mobileNumber": "961890530",
+    "whatsappNumber": "961890530",
+    "email": "mago+vishnuspyroscaretaker132@gmail.com",
+    "createdAt": "2025-03-01 21:51:43",
+    "adminCreatedBy": "433a290b-0416-48c9-ba4e-e87399565f90",
+    "adminUpdatedBy": "433a290b-0416-48c9-ba4e-e87399565f90"
+  },
+  {
+    "id": "54e3f1eb-137f-4a5c-829f-95b0213e065c",
+    "gender": "Male",
+    "firstName": "Pranay Serene CT",
+    "lastName": "Kiran",
+    "mobileNumber": "7481565564",
+    "whatsappNumber": "9381565564",
+    "email": "mago+pranayserenectkiran629@gmail.com",
+    "createdAt": "2025-07-02 18:31:42",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "e857b3aa-b08c-4f58-8e25-c3ebc331bbd1",
+    "gender": "Male",
+    "firstName": "Misto CT",
+    "lastName": "Feroz",
+    "mobileNumber": "7569699725",
+    "whatsappNumber": "7569699725",
+    "email": "mago+mistoctferoz257@gmail.com",
+    "createdAt": "2024-07-09 11:36:30",
+    "updatedAt": "2025-03-25 09:27:50",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "9df1105f-c423-4ebb-bfb7-86226d9ae18a",
+    "gender": "Male",
+    "firstName": "Poojitha CT",
+    "lastName": "Murali",
+    "mobileNumber": "8106917711",
+    "whatsappNumber": "8106917711",
+    "email": "mago+poojithactmurali508@gmail.com",
+    "createdAt": "2024-12-25 18:36:56",
+    "updatedAt": "2025-03-25 09:27:51",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "9b7a114a-9d1d-413f-93cc-8129efe5ff29",
+    "gender": "Male",
+    "firstName": "Smira CT",
+    "lastName": "Ashok",
+    "mobileNumber": "8328408298",
+    "whatsappNumber": "8328408298",
+    "email": "mago+smiractashok930@gmail.com",
+    "createdAt": "2025-03-25 09:28:43",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "126ced4a-85bf-462e-aedc-19452332c6c8",
+    "gender": "Male",
+    "firstName": "Almond Grove CT",
+    "lastName": "Subrata",
+    "mobileNumber": "7289925764",
+    "whatsappNumber": "7289925764",
+    "email": "mago+almondgrovectsubrata645@gmail.com",
+    "createdAt": "2024-07-08 19:16:16",
+    "updatedAt": "2025-03-25 09:27:51",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "08c014d0-f7fa-4a6b-b24e-b50d38ecbd62",
+    "gender": "Male",
+    "firstName": "Eco Retreat CT",
+    "lastName": "Vamsi",
+    "mobileNumber": "9581044823",
+    "whatsappNumber": "9581044823",
+    "email": "mago+ecoretreatctvamsi550@gmail.com",
+    "createdAt": "2025-07-19 14:50:37",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "ba23e9e1-3cf0-40a7-8f22-c54a9e58d58b",
+    "gender": "Male",
+    "firstName": "VasuDev",
+    "lastName": "Reddy",
+    "mobileNumber": "5449206673",
+    "whatsappNumber": "9849206673",
+    "email": "mago+vasudevreddy272@gmail.com",
+    "createdAt": "2024-07-22 16:47:27",
+    "updatedAt": "2024-07-22 16:47:27",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9"
+  },
+  {
+    "id": "0b1373c1-1d25-4ea7-af03-ea54a212d461",
+    "gender": "Female",
+    "firstName": "Sanjana",
+    "lastName": "Instafarms",
+    "mobileNumber": "9319623143",
+    "whatsappNumber": "8019623143",
+    "email": "mago+sanjanainstafarms289@gmail.com",
+    "createdAt": "2025-06-06 18:13:19",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "a7aef962-f7c8-4183-9498-54b66034149f",
+    "gender": "Female",
+    "firstName": "Sukriti CT",
+    "lastName": "Pramila",
+    "mobileNumber": "3903121018",
+    "whatsappNumber": "6303121018",
+    "email": "mago+sukritictpramila829@gmail.com",
+    "createdAt": "2024-12-27 22:23:44",
+    "updatedAt": "2025-03-25 09:27:45",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "f24ce1a4-01dd-49cf-a6f9-3be6ad758aef",
+    "gender": "Male",
+    "firstName": "Vanya CT",
+    "lastName": "Ravi",
+    "mobileNumber": "8897757332",
+    "whatsappNumber": "8897757332",
+    "email": "mago+vanyactravi714@gmail.com",
+    "createdAt": "2025-05-13 17:49:01",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "03fecded-97a6-4516-a1f1-2d5ad8f0b26c",
+    "gender": "Male",
+    "firstName": "Casa Rocca CT",
+    "lastName": "Feroz",
+    "mobileNumber": "6169699725",
+    "whatsappNumber": "7569699725",
+    "email": "mago+casaroccactferoz93@gmail.com",
+    "createdAt": "2024-07-08 19:16:16",
+    "updatedAt": "2025-05-24 18:02:20",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "7b81485e-fcc6-42e5-87db-c63c6f863e8a",
+    "gender": "Male",
+    "firstName": "GS Farms CT",
+    "lastName": "CT",
+    "mobileNumber": "9912255315",
+    "whatsappNumber": "9912255315",
+    "email": "mago+gsfarmsctct759@gmail.com",
+    "createdAt": "2024-12-25 18:13:20",
+    "updatedAt": "2025-03-25 09:27:46",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "02da3443-46cc-4149-bdec-ace2bd9766c6",
+    "gender": "Male",
+    "firstName": "Naveen ",
+    "lastName": "Aarish Caretaker",
+    "mobileNumber": "934632485",
+    "whatsappNumber": "934632485",
+    "email": "mago+naveenaarishcaretaker138@gmail.com",
+    "createdAt": "2025-03-01 21:51:43",
+    "updatedAt": "2025-03-01 21:51:43",
+    "adminCreatedBy": "433a290b-0416-48c9-ba4e-e87399565f90",
+    "adminUpdatedBy": "433a290b-0416-48c9-ba4e-e87399565f90"
+  },
+  {
+    "id": "14fc904a-9f6e-42b0-bee7-140aef1ff6e6",
+    "gender": "Male",
+    "firstName": "Forest Nest CT",
+    "lastName": "Tohid",
+    "mobileNumber": "9763725505",
+    "whatsappNumber": "9763725505",
+    "email": "mago+forestnestcttohid181@gmail.com",
+    "createdAt": "2024-07-11 12:39:25",
+    "updatedAt": "2025-03-25 09:27:48",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "fd5213fd-b945-4d86-92ad-70eaa905e437",
+    "gender": "Male",
+    "firstName": "T farms CT",
+    "lastName": "Naresh",
+    "mobileNumber": "7702124943",
+    "whatsappNumber": "7702124943",
+    "email": "mago+tfarmsctnaresh431@gmail.com",
+    "createdAt": "2024-07-12 18:29:17",
+    "updatedAt": "2025-03-25 09:27:48",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  }
+]

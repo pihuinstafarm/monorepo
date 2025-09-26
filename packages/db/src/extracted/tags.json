@@ -1,0 +1,37 @@
+[
+  {
+    "id": "09bfc007-d4be-43e0-8067-121a5ad03106",
+    "name": "Amenities",
+    "color": "green",
+    "createdAt": "2024-08-11 09:09:17",
+    "updatedAt": "2024-08-11 09:09:17",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "faf0c669-9c52-4599-8eab-d9d70ba3071e",
+    "name": "Bed & Bath",
+    "color": "green",
+    "createdAt": "2024-08-11 09:09:17",
+    "updatedAt": "2024-08-11 09:09:17",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "d5e33cc7-149e-43d9-a37f-1188ea094d79",
+    "name": "Indoors",
+    "color": "green",
+    "createdAt": "2024-08-11 09:09:17",
+    "updatedAt": "2024-08-11 09:09:17",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  },
+  {
+    "id": "d55fb203-4a7d-4a6d-bf84-caff323fa8c0",
+    "name": "Outdoors",
+    "color": "green",
+    "createdAt": "2025-02-10 12:02:43",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "propertyId": "5f755a65-7ce5-4e06-8d02-269078d7f87a",
+    "photoId": "131a99c9-8d80-4a46-9971-2891ea005463",
+    "createdAt": "2025-06-13 20:59:58",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "5f755a65-7ce5-4e06-8d02-269078d7f87a",
+    "photoId": "642fdd73-54fc-44af-be96-42438bfe76fc",
+    "createdAt": "2025-06-13 20:59:58",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "00d82aad-3a3e-439c-8ec6-3abcbd77aa6d",
+    "photoId": "3f3a455e-fc2c-40e9-84b8-50f43ae614ec",
+    "createdAt": "2025-06-13 21:14:04",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "00d82aad-3a3e-439c-8ec6-3abcbd77aa6d",
+    "photoId": "d287991e-05cd-4d1c-91a1-4ced586c52a5",
+    "createdAt": "2025-06-13 21:14:04",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "d7200515-6788-4597-9026-d03bf6507dd2",
+    "photoId": "d2286330-aa79-429a-945a-c329bc3d399f",
+    "createdAt": "2025-06-10 16:42:48",
+    "updatedAt": "2025-06-13 15:18:25",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "d7200515-6788-4597-9026-d03bf6507dd2",
+    "photoId": "1fc2809a-bc82-470a-846c-11cc86e632c2",
+    "createdAt": "2025-06-10 16:42:48",
+    "updatedAt": "2025-06-13 15:18:25",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "db04b0ff-02ce-4f6a-a85d-379efe046260",
+    "photoId": "a9d38e87-f971-4d64-abb4-cc8332c3595e",
+    "createdAt": "2025-06-13 21:08:23",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "db04b0ff-02ce-4f6a-a85d-379efe046260",
+    "photoId": "1039f8f4-2e1b-4a78-b7cd-307088f8fb26",
+    "createdAt": "2025-06-13 21:08:23",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "395c39d0-c3f3-4516-a0bc-39461c3407ac",
+    "photoId": "f6703b16-53de-4642-af0f-70aed818d963",
+    "createdAt": "2025-06-13 21:05:42",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "395c39d0-c3f3-4516-a0bc-39461c3407ac",
+    "photoId": "3bb3803f-4c7f-4904-97dc-752d43acaca2",
+    "createdAt": "2025-06-13 21:05:42",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "f4ac3dcb-1b55-42f9-a7eb-1384bf483049",
+    "photoId": "3aabd644-0d1c-4fa6-ac5b-f1bd2a47d344",
+    "createdAt": "2025-06-13 21:10:28",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "f4ac3dcb-1b55-42f9-a7eb-1384bf483049",
+    "photoId": "e7c4045e-a19a-4c0d-981d-ea0ce209979c",
+    "createdAt": "2025-06-13 21:10:28",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "29837435-87fe-42d0-ab5f-3708ed41791b",
+    "photoId": "ac5fb3d1-21e7-40f9-926f-00d396f1814d",
+    "createdAt": "2025-06-13 20:55:04",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "29837435-87fe-42d0-ab5f-3708ed41791b",
+    "photoId": "4eb603dc-5461-402c-920e-b77e5a11f044",
+    "createdAt": "2025-06-13 20:55:04",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  }
+]

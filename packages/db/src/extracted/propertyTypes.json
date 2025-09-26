@@ -1,0 +1,20 @@
+[
+  {
+    "id": "e7bf8936-35ae-4fdb-8eef-783a3af73ce6",
+    "name": "farmhouses",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "277eb3d6-7ff1-49bd-9c84-b04088e97902",
+    "name": "luxuryvilla",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "id": "8852e09e-5ac7-45b7-bb5c-4c70df149872",
+    "name": "cottages",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  }
+]

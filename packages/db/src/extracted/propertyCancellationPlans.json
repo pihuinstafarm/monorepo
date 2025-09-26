@@ -1,0 +1,902 @@
+[
+  {
+    "propertyId": "a8689bc5-6234-4864-bd07-bf29135db405",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "ce99add9-fd0b-4d92-b5d1-98198ea79c19",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "0622be39-4c13-482b-8152-5c9f0081f804",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "86f086dd-0837-4a9b-aaef-1b261e81612a",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "ca9a72a3-da9e-4fdc-adc8-9b5514a25e6b",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "7a552d87-556d-4249-afe5-84f0efce887b",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "949b3a33-9b7e-4948-a7b6-b9bfa58223cc",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "08b1f53c-d61b-418c-884f-9b533a49424e",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "5186ab69-2758-4e93-9634-cebd6b3304e4",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "5d9c5ec7-5e87-4943-b982-6a090f5789f2",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "6f44588e-b81d-4677-bce0-e3a72200198d",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "13bac9dd-125f-43dc-a5fc-01563e2c1134",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "b2356b2d-6e3a-4032-bd03-352578acf5d8",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "5d84541f-1a5f-4e3f-85fd-169b989dc1af",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "a7b7ba1b-e822-4555-a7df-24ff164cd789",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "d66674a0-cec5-4813-8345-94e1f3b77a71",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "de241327-957a-442b-ab09-5832f3ccc8ec",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "b420ad9e-2516-4ea7-b321-c5424277fee7",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "f607181f-f717-4514-95d2-5fce1106ec51",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "b25dd63b-4289-48c3-9e68-a457220e8662",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "f57c0f84-3fc1-4d94-9dbc-2619d800ddef",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "63970698-0adc-4aae-b0fd-28df5225aac4",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "6fc496fe-6714-419f-83dd-594f2f8fa7ef",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "52ee282d-160b-487c-bbda-885275cc8360",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "98d2c7eb-4bd7-4d1d-9350-51bf6ccc8a54",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "e65958b9-f4e6-4b82-9c2a-c53a7f7449ee",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "70e796e7-29f4-409a-b48d-ff85f63b3b92",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "518f2829-cfea-4f08-a88a-50217648246b",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "3c04753c-6740-49e7-a8b6-11f713c959d1",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "e5ae3f0e-d552-45fa-a27d-09f83aeb2536",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "2847df52-eb84-48b9-be84-a5fa357f2090",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "c8bf830f-be32-4ac6-8852-63fde43bcb1f",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "bbdab17b-a834-4703-885b-b2d15a5b5ee1",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "b45f6831-a2ba-4fb7-90b4-39000c74726a",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "75cbd91e-c73a-4d3c-b6eb-fe21833b7d80",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "1a5788bb-ed41-48d4-bea6-e76c9a8632ed",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "00698f97-38f9-4159-871e-2c7c6809e6bb",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "6bc55657-ca7c-4044-b2b2-e3c0a7e2e271",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "50748205-e193-4c38-9cd6-fe22306630bc",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "adbcdae3-a784-4385-a141-6fbe450e0dee",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "091832c1-598c-4c41-b820-7c45272fc06f",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "5a98701f-7dc0-4303-9e73-0a064842f68e",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "04af2e91-94aa-434d-9de8-be46fb6387ca",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "665a8108-fe3b-43a6-8ef3-74d68a2cdb50",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "6b38cb84-b2ed-45bc-ac6e-7772a6a0503a",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "755c93a1-3ec5-47ef-999f-a58584b76e62",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "8142b441-1507-4cae-bd65-b77ec1ffb2ef",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "74b85788-94e4-4bca-b50b-f707761cb084",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "0dd9cd1f-d367-43ac-bac6-4e1e42e31d60",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "2a806ea3-cd8a-4758-aed6-b679a8ff0342",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "648db98a-62a7-433c-9742-0f3179d6d40e",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "dff43946-414b-4f41-8379-d99c3b21e9f5",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "47a4db20-db09-431a-b0a0-99dc57579fcb",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "f27aeb25-8648-4c2c-97a3-dcc982a1b6d3",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "6f0f09b2-2781-4d53-b7d4-8c92d1a067f8",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "ec27b315-373a-4863-8b67-12d0298c53aa",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "79eae867-473c-4699-97ed-43a924c692e2",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "db2db3a7-6765-447c-9de1-c26292ec52d2",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "04ef87c3-65d7-47c4-83f0-2bc3d2ea8b18",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "abab6f55-eb71-4ed0-802c-098d86d0286e",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "87030781-a029-43d8-b08f-03a1810ea39b",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "b74406c5-52e7-492e-982b-2f955bd55e1d",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "5f78a2ac-e0f6-427b-a445-b89e590377bc",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "a576adda-4640-41bb-8d0c-0b56bb7a66ab",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "327d7ae3-ce8f-4972-959d-dfd704482d4e",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "6439bf32-cbfd-4f17-9019-3a4bd13cdb3e",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "57c72c8a-cc0f-43f7-ac7a-7ae60dc6e2cc",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "f52fc4f1-816c-4a82-aa17-25f85adf9abc",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "576d6af6-31df-4769-84d9-b27d1530743b",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "60aee5df-f25e-4c75-b72d-f185d273707e",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "fce7eb5f-8593-4eb6-876a-2f98609529a7",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "74ee7547-4f28-4ae0-a349-966f966a7726",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "5530be0f-475e-45c9-a6ea-18f428806ee7",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "7200d9a5-4544-4d0c-aa1b-ceb5da550bfb",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "ff7d5928-d354-4f20-bcbd-2d7ef6acae6d",
+    "cancellationPlanId": "cc33afbc-e5cb-4426-adae-ae60a442bfa7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "a8689bc5-6234-4864-bd07-bf29135db405",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "ce99add9-fd0b-4d92-b5d1-98198ea79c19",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "0622be39-4c13-482b-8152-5c9f0081f804",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "86f086dd-0837-4a9b-aaef-1b261e81612a",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "ca9a72a3-da9e-4fdc-adc8-9b5514a25e6b",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "7a552d87-556d-4249-afe5-84f0efce887b",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "949b3a33-9b7e-4948-a7b6-b9bfa58223cc",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "08b1f53c-d61b-418c-884f-9b533a49424e",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "5186ab69-2758-4e93-9634-cebd6b3304e4",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "5d9c5ec7-5e87-4943-b982-6a090f5789f2",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "6f44588e-b81d-4677-bce0-e3a72200198d",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "13bac9dd-125f-43dc-a5fc-01563e2c1134",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "b2356b2d-6e3a-4032-bd03-352578acf5d8",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "5d84541f-1a5f-4e3f-85fd-169b989dc1af",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "a7b7ba1b-e822-4555-a7df-24ff164cd789",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "d66674a0-cec5-4813-8345-94e1f3b77a71",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "de241327-957a-442b-ab09-5832f3ccc8ec",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "b420ad9e-2516-4ea7-b321-c5424277fee7",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "f607181f-f717-4514-95d2-5fce1106ec51",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "b25dd63b-4289-48c3-9e68-a457220e8662",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "f57c0f84-3fc1-4d94-9dbc-2619d800ddef",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "63970698-0adc-4aae-b0fd-28df5225aac4",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "6fc496fe-6714-419f-83dd-594f2f8fa7ef",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "52ee282d-160b-487c-bbda-885275cc8360",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "98d2c7eb-4bd7-4d1d-9350-51bf6ccc8a54",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "e65958b9-f4e6-4b82-9c2a-c53a7f7449ee",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "70e796e7-29f4-409a-b48d-ff85f63b3b92",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "518f2829-cfea-4f08-a88a-50217648246b",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "3c04753c-6740-49e7-a8b6-11f713c959d1",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "e5ae3f0e-d552-45fa-a27d-09f83aeb2536",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "2847df52-eb84-48b9-be84-a5fa357f2090",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "c8bf830f-be32-4ac6-8852-63fde43bcb1f",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "bbdab17b-a834-4703-885b-b2d15a5b5ee1",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "b45f6831-a2ba-4fb7-90b4-39000c74726a",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "75cbd91e-c73a-4d3c-b6eb-fe21833b7d80",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "1a5788bb-ed41-48d4-bea6-e76c9a8632ed",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "00698f97-38f9-4159-871e-2c7c6809e6bb",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "6bc55657-ca7c-4044-b2b2-e3c0a7e2e271",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "50748205-e193-4c38-9cd6-fe22306630bc",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "adbcdae3-a784-4385-a141-6fbe450e0dee",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "091832c1-598c-4c41-b820-7c45272fc06f",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "5a98701f-7dc0-4303-9e73-0a064842f68e",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "04af2e91-94aa-434d-9de8-be46fb6387ca",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "665a8108-fe3b-43a6-8ef3-74d68a2cdb50",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "6b38cb84-b2ed-45bc-ac6e-7772a6a0503a",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "755c93a1-3ec5-47ef-999f-a58584b76e62",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "8142b441-1507-4cae-bd65-b77ec1ffb2ef",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "74b85788-94e4-4bca-b50b-f707761cb084",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "0dd9cd1f-d367-43ac-bac6-4e1e42e31d60",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "2a806ea3-cd8a-4758-aed6-b679a8ff0342",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "648db98a-62a7-433c-9742-0f3179d6d40e",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "dff43946-414b-4f41-8379-d99c3b21e9f5",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "47a4db20-db09-431a-b0a0-99dc57579fcb",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "f27aeb25-8648-4c2c-97a3-dcc982a1b6d3",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "6f0f09b2-2781-4d53-b7d4-8c92d1a067f8",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "ec27b315-373a-4863-8b67-12d0298c53aa",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "79eae867-473c-4699-97ed-43a924c692e2",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "db2db3a7-6765-447c-9de1-c26292ec52d2",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "04ef87c3-65d7-47c4-83f0-2bc3d2ea8b18",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "abab6f55-eb71-4ed0-802c-098d86d0286e",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "87030781-a029-43d8-b08f-03a1810ea39b",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "b74406c5-52e7-492e-982b-2f955bd55e1d",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "5f78a2ac-e0f6-427b-a445-b89e590377bc",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "propertyId": "a576adda-4640-41bb-8d0c-0b56bb7a66ab",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "117dafee-83cb-4e4b-8502-03c518ec6ad9",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "327d7ae3-ce8f-4972-959d-dfd704482d4e",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "6439bf32-cbfd-4f17-9019-3a4bd13cdb3e",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "57c72c8a-cc0f-43f7-ac7a-7ae60dc6e2cc",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "f52fc4f1-816c-4a82-aa17-25f85adf9abc",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "576d6af6-31df-4769-84d9-b27d1530743b",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "60aee5df-f25e-4c75-b72d-f185d273707e",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "fce7eb5f-8593-4eb6-876a-2f98609529a7",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "4e908b45-aedf-40c9-ab42-ae20f9b339e6",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "74ee7547-4f28-4ae0-a349-966f966a7726",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "5530be0f-475e-45c9-a6ea-18f428806ee7",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "7200d9a5-4544-4d0c-aa1b-ceb5da550bfb",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  },
+  {
+    "propertyId": "ff7d5928-d354-4f20-bcbd-2d7ef6acae6d",
+    "cancellationPlanId": "f3dff248-6fbd-4a10-ad72-7cbdbf2b14f7",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0"
+  }
+]

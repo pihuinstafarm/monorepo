@@ -1,0 +1,73 @@
+[
+  {
+    "id": "5f755a65-7ce5-4e06-8d02-269078d7f87a",
+    "heading": "carousel_1",
+    "subHeading": "carousel_1",
+    "weight": 800,
+    "property": "4666657d-4e6f-4023-8aef-b5b952bda1ee",
+    "createdAt": "2025-06-13 20:59:58",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "00d82aad-3a3e-439c-8ec6-3abcbd77aa6d",
+    "heading": "carousel_2",
+    "subHeading": "carousel_2",
+    "weight": 300,
+    "property": "4666657d-4e6f-4023-8aef-b5b952bda1ee",
+    "createdAt": "2025-06-13 21:14:04",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "d7200515-6788-4597-9026-d03bf6507dd2",
+    "heading": "carousel_3",
+    "subHeading": "carousel_3",
+    "weight": 1000,
+    "property": "4666657d-4e6f-4023-8aef-b5b952bda1ee",
+    "createdAt": "2025-06-10 16:42:48",
+    "updatedAt": "2025-06-13 15:18:25",
+    "adminCreatedBy": "952885c6-bb67-4fc0-ac39-31910f89a6b0",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "db04b0ff-02ce-4f6a-a85d-379efe046260",
+    "heading": "carousel_4",
+    "subHeading": "carousel_4",
+    "weight": 500,
+    "property": "4666657d-4e6f-4023-8aef-b5b952bda1ee",
+    "createdAt": "2025-06-13 21:08:23",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "395c39d0-c3f3-4516-a0bc-39461c3407ac",
+    "heading": "carousel_5",
+    "subHeading": "carousel_5",
+    "weight": 700,
+    "property": "4666657d-4e6f-4023-8aef-b5b952bda1ee",
+    "createdAt": "2025-06-13 21:05:42",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "f4ac3dcb-1b55-42f9-a7eb-1384bf483049",
+    "heading": "carousel_6",
+    "subHeading": "carousel_6",
+    "weight": 400,
+    "property": "4666657d-4e6f-4023-8aef-b5b952bda1ee",
+    "createdAt": "2025-06-13 21:10:28",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  },
+  {
+    "id": "29837435-87fe-42d0-ab5f-3708ed41791b",
+    "heading": "carousel_7",
+    "subHeading": "carousel_7",
+    "weight": 900,
+    "property": "4666657d-4e6f-4023-8aef-b5b952bda1ee",
+    "createdAt": "2025-06-13 20:55:04",
+    "adminCreatedBy": "df152672-baba-4e34-a04a-c53abb247a55",
+    "adminUpdatedBy": "df152672-baba-4e34-a04a-c53abb247a55"
+  }
+]

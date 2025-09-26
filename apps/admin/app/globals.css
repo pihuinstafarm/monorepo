@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@plugin "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Compact dropdown styling */
+/* [data-testid="flowbite-dropdown"] {
+  max-height: 80px !important;
+  overflow-y: auto !important;
+}
+
+[data-testid="flowbite-dropdown"] [role="menu"] {
+  padding: 0 !important;
+  max-height: 80px !important;
+}
+
+[data-testid="flowbite-dropdown"] [role="menuitem"] {
+  padding: 4px 12px !important;
+  font-size: 14px !important;
+} */
